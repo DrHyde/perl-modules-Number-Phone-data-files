@@ -127,6 +127,8 @@
 <root>
 <inputdata>
 <npa>684</npa>
+<pastdays>0</pastdays>
+<nextdays>0</nextdays>
 </inputdata>
 <prefixdata>
 <npa>684</npa>
@@ -149,7 +151,7 @@
 <rc-h>18300</rc-h>
 <rc-lat></rc-lat>
 <rc-lon></rc-lon>
-<effdate></effdate>
+<effdate>2024-01-19</effdate>
 <discdate></discdate>
 <udate>2024-01-14 21:44:47</udate>
 </prefixdata>
@@ -174,7 +176,7 @@
 <rc-h>18300</rc-h>
 <rc-lat></rc-lat>
 <rc-lon></rc-lon>
-<effdate></effdate>
+<effdate>2024-01-19</effdate>
 <discdate></discdate>
 <udate>2024-01-14 21:44:47</udate>
 </prefixdata>
@@ -199,7 +201,7 @@
 <rc-h>18300</rc-h>
 <rc-lat></rc-lat>
 <rc-lon></rc-lon>
-<effdate></effdate>
+<effdate>2024-01-19</effdate>
 <discdate></discdate>
 <udate>2024-01-14 21:44:47</udate>
 </prefixdata>
@@ -224,7 +226,7 @@
 <rc-h>18300</rc-h>
 <rc-lat></rc-lat>
 <rc-lon></rc-lon>
-<effdate></effdate>
+<effdate>2024-01-19</effdate>
 <discdate></discdate>
 <udate>2024-01-14 21:44:47</udate>
 </prefixdata>
@@ -249,7 +251,7 @@
 <rc-h>18300</rc-h>
 <rc-lat></rc-lat>
 <rc-lon></rc-lon>
-<effdate></effdate>
+<effdate>2024-01-19</effdate>
 <discdate></discdate>
 <udate>2024-01-14 21:44:47</udate>
 </prefixdata>
@@ -274,7 +276,7 @@
 <rc-h>18300</rc-h>
 <rc-lat></rc-lat>
 <rc-lon></rc-lon>
-<effdate></effdate>
+<effdate>2024-01-19</effdate>
 <discdate></discdate>
 <udate>2024-01-14 21:44:47</udate>
 </prefixdata>
@@ -299,7 +301,7 @@
 <rc-h>18300</rc-h>
 <rc-lat></rc-lat>
 <rc-lon></rc-lon>
-<effdate></effdate>
+<effdate>2024-01-19</effdate>
 <discdate></discdate>
 <udate>2024-01-14 21:44:47</udate>
 </prefixdata>
@@ -324,7 +326,7 @@
 <rc-h>18300</rc-h>
 <rc-lat></rc-lat>
 <rc-lon></rc-lon>
-<effdate></effdate>
+<effdate>2024-01-19</effdate>
 <discdate></discdate>
 <udate>2024-01-14 21:44:47</udate>
 </prefixdata>
@@ -349,7 +351,7 @@
 <rc-h>18300</rc-h>
 <rc-lat></rc-lat>
 <rc-lon></rc-lon>
-<effdate></effdate>
+<effdate>2024-01-19</effdate>
 <discdate></discdate>
 <udate>2024-01-14 21:44:47</udate>
 </prefixdata>

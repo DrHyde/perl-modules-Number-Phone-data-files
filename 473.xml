@@ -127,6 +127,8 @@
 <root>
 <inputdata>
 <npa>473</npa>
+<pastdays>0</pastdays>
+<nextdays>0</nextdays>
 </inputdata>
 <prefixdata>
 <npa>473</npa>

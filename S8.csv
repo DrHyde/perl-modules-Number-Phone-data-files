@@ -114,7 +114,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8000 13,Allocated,Virgin Media Limited,10 digit numbers,23/05/2002
 8000 14 0,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8000 14 1,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
-8000 14 2,Allocated,TalkTalk Communications Limited,10 digit numbers,23/04/2012
+8000 14 2,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8000 14 4,Allocated,WIRELESS LOGIC LIMITED,10 digit numbers,27/05/2022
 8000 14 5,Allocated,Wavenet UK Ltd,10 digit numbers,17/12/2010
 8000 14 6,Allocated,HAVENSTOKE COMMUNICATIONS LTD,10 digit numbers,17/03/2026
@@ -131,7 +131,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8000 16 8,Allocated,Simple Call Limited,10 digit numbers,12/05/2022
 8000 16 9,Allocated,Nexus Telecommunications Limited,10 digit numbers,30/04/2013
 8000 18,Allocated,Verizon UK Limited,10 digit numbers,08/09/1995
-8000 19,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8000 19,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8000 20 0,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8000 20 2,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8000 20 3,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
@@ -144,10 +144,10 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8000 21 1,Allocated,Mintaka Limited,10 digit numbers,05/03/2010
 8000 21 2,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
 8000 21 3,Allocated,Daisy Communications Ltd,10 digit numbers,21/12/2010
-8000 21 4,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8000 21 4,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8000 21 5,Allocated,Spoke (Interactive) Limited,10 digit numbers,23/06/2011
 8000 21 6,Allocated,Node4 Ltd,10 digit numbers,02/11/2012
-8000 21 7,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8000 21 7,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8000 21 8,Allocated,BCH Digital Limited,10 digit numbers,26/10/2010
 8000 21 9,Allocated,Planet Telecom Ltd,10 digit numbers,10/10/2011
 8000 22 0,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
@@ -164,7 +164,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8000 23 4,Allocated,BT,10 digit numbers,03/11/2004
 8000 23 5,Allocated,BT,10 digit numbers,10/10/2011
 8000 23 6,Allocated,BT,10 digit numbers,10/10/2011
-8000 23 7,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8000 23 7,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8000 23 8,Allocated,BT,10 digit numbers,01/05/2012
 8000 23 9,Allocated,Telappliant Limited,10 digit numbers,16/04/2013
 8000 24 0,Allocated(Closed Range),BT,9 digit numbers,14/01/2003
@@ -203,7 +203,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8000 31 1,Allocated(Closed Range),BT,9 digit numbers,29/02/2000
 8000 31 4,Allocated,BT,10 digit numbers,14/03/2013
 8000 31 5,Allocated,BT,10 digit numbers,14/03/2013
-8000 31 6,Allocated,TalkTalk Communications Limited,10 digit numbers,10/03/2006
+8000 31 6,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8000 31 7,Allocated,Pipex Communications PLC,10 digit numbers,14/07/2000
 8000 31 8,Allocated,Belgacom International Carrier Services SA,10 digit numbers,20/06/2016
 8000 31 9,Allocated,Dynamic Mobile Billing Limited,10 digit numbers,12/10/2000
@@ -219,7 +219,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8000 34,Allocated,DRD Communications Limited,10 digit numbers,05/10/2023
 8000 35,Allocated,Daisy Communications Ltd,10 digit numbers,21/12/2010
 8000 36,Allocated,BT,10 digit numbers,03/05/2024
-8000 37,Allocated,TalkTalk Communications Limited,10 digit numbers,25/03/2025
+8000 37,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8000 38,Allocated,Daisy Communications Ltd,10 digit numbers,21/12/2010
 8000 39,Allocated,Eircom (UK) Limited,10 digit numbers,31/01/2000
 8000 40 0,Allocated(Closed Range),BT,9 digit numbers,29/02/2000
@@ -235,7 +235,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8000 41 7,Allocated,Callitech Limited,10 digit numbers,27/03/2017
 8000 41 8,Allocated,Magrathea Telecommunications Limited,10 digit numbers,20/03/2017
 8000 41 9,Allocated,AQL Wholesale Ltd,10 digit numbers,04/08/2015
-8000 42,Allocated,TalkTalk Communications Limited,10 digit numbers,27/09/2011
+8000 42,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8000 43,Allocated,Telecoms World Limited,10 digit numbers,20/03/2002
 8000 44 0,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8000 44 1,Allocated,Square 1 Communications Limited,10 digit numbers,02/09/2014
@@ -272,7 +272,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8000 48 7,Allocated,BT,10 digit numbers,26/03/2019
 8000 48 8,Allocated,Voxbone SA,10 digit numbers,28/12/2007
 8000 48 9,Allocated,BT,10 digit numbers,26/03/2019
-8000 49,Allocated,TalkTalk Communications Limited,10 digit numbers,30/05/2007
+8000 49,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8000 50 1,Allocated,Redcentric Solutions Limited,10 digit numbers,25/05/2016
 8000 50 2,Allocated,Budget Numbers Limited,10 digit numbers,26/04/2007
 8000 50 5,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
@@ -407,12 +407,12 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8000 80 9,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8000 81,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
 8000 82,Allocated,Six Degrees Technology Group Limited,10 digit numbers,16/09/2020
-8000 83,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8000 83,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8000 84 0,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8000 84 1,Allocated,Magrathea Telecommunications Limited,10 digit numbers,22/07/2010
 8000 84 2,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8000 84 3,Allocated,Magrathea Telecommunications Limited,10 digit numbers,19/04/2011
-8000 84 4,Allocated,TalkTalk Communications Limited,10 digit numbers,14/10/2013
+8000 84 4,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8000 84 5,Allocated,Barritel Limited,10 digit numbers,09/05/2005
 8000 84 6,Allocated,Magrathea Telecommunications Limited,10 digit numbers,22/07/2010
 8000 84 7,Allocated,BT,10 digit numbers,04/06/2025
@@ -444,7 +444,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8000 88 8,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8000 89,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
 8000 90 0,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
-8000 90 1,Allocated,TalkTalk Communications Limited,10 digit numbers,02/02/2007
+8000 90 1,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8000 90 2,Allocated,Telefonica UK Limited,10 digit numbers,08/11/2010
 8000 90 3,Allocated,Magrathea Telecommunications Limited,10 digit numbers,05/04/2013
 8000 90 4,Free,,10 digit numbers,
@@ -452,9 +452,9 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8000 90 6,Free,,10 digit numbers,
 8000 90 8,Allocated,Neutrino Networks Limited,10 digit numbers,19/12/2018
 8000 90 9,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
-8000 91,Allocated,Syntec Limited,10 digit numbers,02/11/1999
+8000 91,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8000 92,Allocated,Vodafone Ltd (C&W),10 digit numbers,12/09/2013
-8000 93,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8000 93,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8000 94 0,Allocated,Sigma Voice Solutions Ltd,10 digit numbers,31/12/2007
 8000 94 1,Free,,10 digit numbers,
 8000 94 2,Free,,10 digit numbers,
@@ -467,7 +467,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8000 96,Allocated,Vodafone Ltd (C&W),10 digit numbers,12/09/2013
 8000 97,Allocated,WAVECREST NETWORKS LIMITED,10 digit numbers,16/12/2019
 8000 98 0,Allocated,24 Seven Cloud Communications Ltd,10 digit numbers,07/10/2019
-8000 98 1,Allocated,Onvoy Communications Ltd.,10 digit numbers,08/04/2022
+8000 98 1,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,27/11/2026
 8000 98 2,Allocated,BT,10 digit numbers,28/07/2022
 8000 98 3,Allocated,BT,10 digit numbers,28/07/2022
 8000 98 4,Allocated,Voxbone SA,10 digit numbers,18/08/2022
@@ -491,14 +491,14 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8001 01 4,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8001 01 6,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8001 01 7,Allocated,Orbtalk Limited,10 digit numbers,10/05/2011
-8001 01 8,Allocated,TalkTalk Communications Limited,10 digit numbers,01/05/2014
+8001 01 8,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8001 01 9,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8001 02 0,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8001 02 1,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8001 02 2,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8001 02 3,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8001 02 4,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
-8001 02 5,Allocated,TalkTalk Communications Limited,10 digit numbers,27/07/2012
+8001 02 5,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8001 02 6,Allocated,DIDWW Ireland Limited,10 digit numbers,10/02/2021
 8001 02 7,Free,,10 digit numbers,
 8001 02 8,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
@@ -510,7 +510,6 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8001 03 4,Free,,10 digit numbers,
 8001 03 5,Free,,10 digit numbers,
 8001 03 6,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
-8001 03 7,Designated,,10 digit numbers,
 8001 03 8,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8001 03 9,Free,,10 digit numbers,
 8001 04 0,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
@@ -568,7 +567,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8001 10 2,Allocated,Daisy Communications Ltd,10 digit numbers,21/12/2010
 8001 10 3,Allocated,Daisy Communications Ltd,10 digit numbers,21/12/2010
 8001 10 4,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
-8001 10 5,Allocated,TalkTalk Communications Limited,10 digit numbers,25/01/2008
+8001 10 5,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8001 10 6,Allocated,Daisy Communications Ltd,10 digit numbers,21/12/2010
 8001 10 7,Free,,10 digit numbers,
 8001 10 8,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
@@ -579,7 +578,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8001 11 3,Allocated(Closed Range),BT,9 digit numbers,26/01/2004
 8001 11 4,Allocated,BT,10 digit numbers,15/06/2005
 8001 11 5,Allocated(Closed Range),BT,9 digit numbers,26/01/2004
-8001 11 6,Allocated,TalkTalk Communications Limited,10 digit numbers,13/08/2004
+8001 11 6,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8001 11 7,Allocated(Closed Range),BT,9 digit numbers,26/01/2004
 8001 11 8,Allocated(Closed Range),BT,9 digit numbers,26/01/2004
 8001 11 9,Allocated(Closed Range),BT,9 digit numbers,26/01/2004
@@ -624,7 +623,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8001 16 0,Free,,10 digit numbers,
 8001 16 2,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8001 16 3,Free,,10 digit numbers,
-8001 16 4,Allocated,TalkTalk Communications Limited,10 digit numbers,02/02/2007
+8001 16 4,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8001 16 5,Free,,10 digit numbers,
 8001 16 6,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8001 16 7,Free,,10 digit numbers,
@@ -744,7 +743,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8001 29 7,Free,,10 digit numbers,
 8001 29 8,Free,,10 digit numbers,
 8001 29 9,Allocated,Telecoms World Direct Limited,10 digit numbers,12/06/2014
-8001 30 0,Allocated,TalkTalk Communications Limited,10 digit numbers,20/02/2006
+8001 30 0,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8001 30 1,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8001 30 2,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8001 30 3,Allocated,Windsor Telecom Limited,10 digit numbers,13/06/2011
@@ -757,7 +756,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8001 31 0,Allocated,Cloudcall Limited,10 digit numbers,15/06/2011
 8001 31 1,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8001 31 2,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
-8001 31 3,Allocated,TalkTalk Communications Limited,10 digit numbers,06/04/2005
+8001 31 3,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8001 31 4,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8001 31 5,Free,,10 digit numbers,
 8001 31 6,Free,,10 digit numbers,
@@ -838,7 +837,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8001 44 1,Allocated(Closed Range),BT,9 digit numbers,17/01/2005
 8001 44 2,Allocated(Closed Range),BT,9 digit numbers,14/01/2003
 8001 44 3,Free,,10 digit numbers,
-8001 44 4,Allocated,TalkTalk Communications Limited,10 digit numbers,13/08/2004
+8001 44 4,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8001 44 5,Allocated,Nuso Cloud UK Limited,10 digit numbers,25/06/2015
 8001 44 6,Free,,10 digit numbers,
 8001 44 7,Allocated(Closed Range),BT,9 digit numbers,17/01/2005
@@ -1526,7 +1525,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8002 29 7,Free,,10 digit numbers,
 8002 29 8,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8002 29 9,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
-8002 30 0,Allocated,TalkTalk Communications Limited,10 digit numbers,20/02/2006
+8002 30 0,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8002 30 1,Free,,10 digit numbers,
 8002 30 2,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8002 30 3,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
@@ -1540,7 +1539,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8002 31 2,Allocated(Closed Range),BT,9 digit numbers,29/02/2000
 8002 31 3,Free,,10 digit numbers,
 8002 31 4,Free,,10 digit numbers,
-8002 31 5,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8002 31 5,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8002 31 6,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
 8002 31 7,Free,,10 digit numbers,
 8002 31 8,Free,,10 digit numbers,
@@ -1681,7 +1680,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8002 46 8,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8002 46 9,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8002 47 0,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
-8002 47 1,Allocated,TalkTalk Communications Limited,10 digit numbers,19/01/2004
+8002 47 1,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8002 47 2,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8002 47 3,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8002 47 4,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
@@ -1937,7 +1936,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8002 75 8,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8002 75 9,Free,,10 digit numbers,
 8002 76 0,Free,,10 digit numbers,
-8002 76 1,Allocated,TalkTalk Communications Limited,10 digit numbers,30/01/2009
+8002 76 1,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8002 76 2,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8002 76 3,Free,,10 digit numbers,
 8002 76 4,Free,,10 digit numbers,
@@ -1967,7 +1966,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8002 78 8,Free,,10 digit numbers,
 8002 78 9,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8002 79,Allocated,Verizon UK Limited,10 digit numbers,24/07/1995
-8002 80 0,Allocated,TalkTalk Communications Limited,10 digit numbers,20/02/2006
+8002 80 0,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8002 80 1,Free,,10 digit numbers,
 8002 80 2,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8002 80 3,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
@@ -2044,8 +2043,8 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8002 88 5,Allocated(Closed Range),BT,9 digit numbers,14/01/2003
 8002 88 6,Allocated(Closed Range),BT,9 digit numbers,14/01/2003
 8002 88 7,Free,,10 digit numbers,
-8002 88 8,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8002 88 9,Allocated,TalkTalk Communications Limited,10 digit numbers,06/04/2005
+8002 88 8,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8002 88 9,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8002 89,Allocated(Closed Range),BT,9 digit numbers,
 8002 90 1,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8002 90 2,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
@@ -2115,7 +2114,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8002 97 7,Free,,10 digit numbers,
 8002 97 8,Free,,10 digit numbers,
 8002 97 9,Free,,10 digit numbers,
-8002 98,Allocated,TalkTalk Communications Limited,10 digit numbers,15/10/2013
+8002 98,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8002 99 0,Free,,10 digit numbers,
 8002 99 1,Free,,10 digit numbers,
 8002 99 2,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
@@ -2198,7 +2197,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8003 07 8,Free,,10 digit numbers,
 8003 07 9,Free,,10 digit numbers,
 8003 08 0,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
-8003 08 1,Allocated,TalkTalk Communications Limited,10 digit numbers,02/02/2007
+8003 08 1,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8003 08 2,Free,,10 digit numbers,
 8003 08 3,Free,,10 digit numbers,
 8003 08 4,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
@@ -2602,7 +2601,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8003 54 7,Free,,10 digit numbers,
 8003 54 8,Allocated(Closed Range),BT,9 digit numbers,14/01/2003
 8003 54 9,Free,,10 digit numbers,
-8003 55,Allocated,TalkTalk Communications Limited,10 digit numbers,12/06/2006
+8003 55,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8003 56 1,Free,,10 digit numbers,
 8003 56 2,Free,,10 digit numbers,
 8003 56 3,Free,,10 digit numbers,
@@ -2758,7 +2757,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8003 77 4,Free,,10 digit numbers,
 8003 77 5,Allocated(Closed Range),BT,9 digit numbers,14/01/2003
 8003 77 6,Allocated(Closed Range),BT,9 digit numbers,14/01/2003
-8003 77 7,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8003 77 7,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8003 77 8,Free,,10 digit numbers,
 8003 77 9,Free,,10 digit numbers,
 8003 78,Allocated(Closed Range),BT,9 digit numbers,
@@ -2772,7 +2771,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8003 79 7,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8003 79 8,Free,,10 digit numbers,
 8003 79 9,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
-8003 80 0,Allocated,TalkTalk Communications Limited,10 digit numbers,20/02/2006
+8003 80 0,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8003 80 1,Free,,10 digit numbers,
 8003 80 2,Free,,10 digit numbers,
 8003 80 3,Allocated(Closed Range),BT,9 digit numbers,14/01/2003
@@ -3428,7 +3427,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8004 57 7,Free,,10 digit numbers,
 8004 57 8,Free,,10 digit numbers,
 8004 57 9,Free,,10 digit numbers,
-8004 58,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8004 58,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8004 59 0,Free,,10 digit numbers,
 8004 59 1,Free,,10 digit numbers,
 8004 59 2,Free,,10 digit numbers,
@@ -3496,7 +3495,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8004 65 8,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8004 65 9,Free,,10 digit numbers,
 8004 66 0,Free,,10 digit numbers,
-8004 66 1,Allocated,TalkTalk Communications Limited,10 digit numbers,02/02/2007
+8004 66 1,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8004 66 2,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8004 66 3,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8004 66 4,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
@@ -4151,7 +4150,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8005 41 7,Free,,10 digit numbers,
 8005 41 8,Free,,10 digit numbers,
 8005 41 9,Free,,10 digit numbers,
-8005 42,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8005 42,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8005 43 0,Free,,10 digit numbers,
 8005 43 1,Free,,10 digit numbers,
 8005 43 2,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
@@ -4501,7 +4500,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8005 82 6,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8005 82 7,Free,,10 digit numbers,
 8005 82 9,Free,,10 digit numbers,
-8005 83,Allocated,TalkTalk Communications Limited,10 digit numbers,14/10/2013
+8005 83,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8005 84 0,Free,,10 digit numbers,
 8005 84 1,Free,,10 digit numbers,
 8005 84 2,Free,,10 digit numbers,
@@ -4527,7 +4526,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8005 88 1,Free,,10 digit numbers,
 8005 88 2,Free,,10 digit numbers,
 8005 88 3,Free,,10 digit numbers,
-8005 88 4,Allocated,TalkTalk Communications Limited,10 digit numbers,02/02/2007
+8005 88 4,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8005 88 5,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8005 88 6,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8005 88 9,Free,,10 digit numbers,
@@ -4563,7 +4562,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8005 93 7,Free,,10 digit numbers,
 8005 93 8,Free,,10 digit numbers,
 8005 93 9,Free,,10 digit numbers,
-8005 94,Allocated,TalkTalk Communications Limited,10 digit numbers,14/10/2013
+8005 94,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8005 95 0,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8005 95 1,Free,,10 digit numbers,
 8005 95 2,Free,,10 digit numbers,
@@ -4836,7 +4835,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8006 29 7,Free,,10 digit numbers,
 8006 29 8,Free,,10 digit numbers,
 8006 29 9,Free,,10 digit numbers,
-8006 30 0,Allocated,TalkTalk Communications Limited,10 digit numbers,06/04/2005
+8006 30 0,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8006 30 2,Free,,10 digit numbers,
 8006 30 3,Free,,10 digit numbers,
 8006 30 4,Free,,10 digit numbers,
@@ -5324,7 +5323,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8006 88 5,Allocated(Closed Range),BT,9 digit numbers,14/01/2003
 8006 88 6,Allocated(Closed Range),BT,9 digit numbers,14/01/2003
 8006 88 7,Allocated(Closed Range),BT,9 digit numbers,14/01/2003
-8006 88 8,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8006 88 8,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8006 88 9,Allocated,Telecoms World Limited,10 digit numbers,01/05/2008
 8006 89,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8006 90 0,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
@@ -6106,7 +6105,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8007 80 7,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8007 80 8,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8007 80 9,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
-8007 81,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8007 81,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8007 82 0,Free,,10 digit numbers,
 8007 82 1,Free,,10 digit numbers,
 8007 82 2,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
@@ -6204,7 +6203,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8008 02 7,Free,,10 digit numbers,
 8008 02 8,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8008 02 9,Allocated,TGL Services (UK) Ltd,10 digit numbers,09/01/2018
-8008 03 0,Allocated,TalkTalk Communications Limited,10 digit numbers,06/04/2005
+8008 03 0,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8008 03 1,Free,,10 digit numbers,
 8008 03 2,Free,,10 digit numbers,
 8008 03 3,Free,,10 digit numbers,
@@ -6220,8 +6219,8 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8008 04 3,Free,,10 digit numbers,
 8008 04 4,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8008 04 5,Free,,10 digit numbers,
-8008 04 6,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8008 04 7,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8008 04 6,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8008 04 7,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8008 04 8,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,13/02/2002
 8008 04 9,Free,,10 digit numbers,
 8008 05 0,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
@@ -6255,7 +6254,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8008 07 9,Free,,10 digit numbers,
 8008 08 0,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8008 08 1,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
-8008 08 3,Allocated,TalkTalk Communications Limited,10 digit numbers,01/05/2014
+8008 08 3,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8008 08 4,Quarantined,,10 digit numbers,
 8008 08 5,Allocated,(AQ) LIMITED,10 digit numbers,28/09/2012
 8008 08 6,Allocated,Mi Telecom Limited,10 digit numbers,15/04/2014
@@ -6290,7 +6289,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8008 11 6,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8008 11 7,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8008 11 8,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
-8008 11 9,Allocated,Syntec Limited,10 digit numbers,12/08/2003
+8008 11 9,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8008 12 0,Free,,10 digit numbers,
 8008 12 1,Allocated,Microtalk Europe Limited,10 digit numbers,10/03/2016
 8008 12 2,Allocated,Nuso Cloud UK Limited,10 digit numbers,19/10/2017
@@ -6356,7 +6355,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8008 19 6,Free,,10 digit numbers,
 8008 19 7,Free,,10 digit numbers,
 8008 19 8,Free,,10 digit numbers,
-8008 19 9,Allocated,TalkTalk Communications Limited,10 digit numbers,18/12/2007
+8008 19 9,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8008 20 0,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8008 20 1,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8008 20 2,Allocated,Datazero Ltd,10 digit numbers,11/07/2011
@@ -6494,7 +6493,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8008 39 7,Free,,10 digit numbers,
 8008 39 8,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8008 39 9,Free,,10 digit numbers,
-8008 40,Allocated,TalkTalk Communications Limited,10 digit numbers,21/02/2008
+8008 40,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8008 41 0,Free,,10 digit numbers,
 8008 41 1,Allocated,Telecoms World Direct Limited,10 digit numbers,12/06/2014
 8008 41 2,Free,,10 digit numbers,
@@ -6655,8 +6654,8 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8008 60 0,Allocated,Barritel Limited,10 digit numbers,09/05/2005
 8008 60 1,Free,,10 digit numbers,
 8008 60 2,Free,,10 digit numbers,
-8008 60 3,Allocated,Syntec Limited,10 digit numbers,18/09/2006
-8008 60 4,Allocated,Syntec Limited,10 digit numbers,18/09/2006
+8008 60 3,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
+8008 60 4,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8008 60 5,Free,,10 digit numbers,
 8008 60 6,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8008 60 7,Free,,10 digit numbers,
@@ -6825,7 +6824,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8008 77 5,Free,,10 digit numbers,
 8008 77 6,Free,,10 digit numbers,
 8008 77 7,Allocated(Closed Range),BT,9 digit numbers,02/12/2003
-8008 77 8,Allocated,TalkTalk Communications Limited,10 digit numbers,06/04/2005
+8008 77 8,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8008 77 9,Free,,10 digit numbers,
 8008 78 0,Allocated,IV Response Limited,10 digit numbers,16/09/2005
 8008 78 1,Free,,10 digit numbers,
@@ -6859,7 +6858,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8008 81 2,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8008 81 3,Allocated,Nodemax Limited,10 digit numbers,28/10/2008
 8008 81 4,Free,,10 digit numbers,
-8008 81 5,Allocated,TalkTalk Communications Limited,10 digit numbers,18/12/2007
+8008 81 5,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8008 81 6,Allocated,Atlantic Communications Corp Ltd,10 digit numbers,18/11/2013
 8008 81 7,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8008 81 8,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,26/10/2012
@@ -6961,7 +6960,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8009 01 7,Free,,10 digit numbers,
 8009 01 8,Free,,10 digit numbers,
 8009 01 9,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
-8009 02 0,Allocated,TalkTalk Communications Limited,10 digit numbers,27/10/2004
+8009 02 0,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8009 02 1,Free,,10 digit numbers,
 8009 02 2,Free,,10 digit numbers,
 8009 02 3,Free,,10 digit numbers,
@@ -7286,19 +7285,19 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8009 51 9,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8009 52,Allocated,Virgin Media Limited,10 digit numbers,19/02/1997
 8009 53,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
-8009 54,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8009 54,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8009 55 0,Allocated,TTNC Limited,10 digit numbers,02/10/2013
 8009 55 1,Allocated,TTNC Limited,10 digit numbers,02/10/2013
 8009 55 2,Allocated,TTNC Limited,10 digit numbers,01/10/2013
 8009 55 3,Allocated,TTNC Limited,10 digit numbers,01/10/2013
 8009 55 4,Allocated,TTNC Limited,10 digit numbers,01/10/2013
-8009 55 5,Allocated,TalkTalk Communications Limited,10 digit numbers,13/08/2004
+8009 55 5,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8009 55 6,Allocated,TTNC Limited,10 digit numbers,01/10/2013
 8009 55 7,Allocated,TTNC Limited,10 digit numbers,01/10/2013
 8009 55 8,Allocated,TTNC Limited,10 digit numbers,01/10/2013
 8009 55 9,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8009 56,Allocated,EE Limited ( TM),10 digit numbers,21/02/2000
-8009 57,Allocated,TalkTalk Communications Limited,10 digit numbers,07/11/2013
+8009 57,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8009 58 0,Free,,10 digit numbers,
 8009 58 2,Free,,10 digit numbers,
 8009 58 3,Free,,10 digit numbers,
@@ -7353,11 +7352,11 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8009 77 1,Free,,10 digit numbers,
 8009 77 2,Free,,10 digit numbers,
 8009 77 3,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
-8009 77 4,Allocated,TalkTalk Communications Limited,10 digit numbers,08/03/2004
-8009 77 5,Allocated,TalkTalk Communications Limited,10 digit numbers,08/03/2004
-8009 77 6,Allocated,TalkTalk Communications Limited,10 digit numbers,08/03/2004
-8009 77 7,Allocated,TalkTalk Communications Limited,10 digit numbers,08/03/2004
-8009 77 8,Allocated,TalkTalk Communications Limited,10 digit numbers,08/03/2004
+8009 77 4,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8009 77 5,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8009 77 6,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8009 77 7,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8009 77 8,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8009 77 9,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8009 78 0,Free,,10 digit numbers,
 8009 78 1,Free,,10 digit numbers,
@@ -7405,7 +7404,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8009 87 7,Allocated,Telecoms World Limited,10 digit numbers,13/04/2007
 8009 87 8,Allocated,DRD Communications Limited,10 digit numbers,05/10/2023
 8009 87 9,Allocated,Sound Advertising Ltd,10 digit numbers,30/10/2007
-8009 88,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8009 88,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8009 89 0,Allocated,DRD Communications Limited,10 digit numbers,05/10/2023
 8009 89 2,Free,,10 digit numbers,
 8009 89 3,Free,,10 digit numbers,
@@ -7417,7 +7416,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8009 89 9,Allocated(Closed Range),BT,9 digit numbers,22/01/2003
 8009 90 0,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8009 90 1,Free,,10 digit numbers,
-8009 90 3,Allocated,TalkTalk Communications Limited,10 digit numbers,25/01/2008
+8009 90 3,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8009 90 5,Free,,10 digit numbers,
 8009 90 6,Allocated,ETC Telecom Limited,10 digit numbers,31/08/2007
 8009 90 7,Allocated,Chess Limited,10 digit numbers,10/04/2018
@@ -7458,7 +7457,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8009 94 8,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
 8009 94 9,Allocated,Telecoms World Limited,10 digit numbers,01/05/2008
 8009 95 0,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
-8009 95 1,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8009 95 1,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8009 95 2,Free,,10 digit numbers,
 8009 95 3,Free,,10 digit numbers,
 8009 95 4,Free,,10 digit numbers,
@@ -7467,7 +7466,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8009 95 7,Free,,10 digit numbers,
 8009 95 8,Free,,10 digit numbers,
 8009 95 9,Allocated(Closed Range),BT,9 digit numbers,24/04/2001
-8009 96 1,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8009 96 1,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8009 96 2,Allocated(Closed Range),BT,9 digit numbers,29/02/2000
 8009 96 3,Free,,10 digit numbers,
 8009 96 4,Free,,10 digit numbers,
@@ -7609,7 +7608,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8081 02,Allocated,Nuso Cloud UK Limited,10 digit numbers,04/12/2013
 8081 05,Allocated,Verizon UK Limited,10 digit numbers,09/08/1999
 8081 07,Allocated,Virgin Media Limited,10 digit numbers,23/05/2002
-8081 08,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8081 08,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8081 09,Allocated,Colt Technology Services,10 digit numbers,20/07/2004
 8081 10,Allocated,Telecom2 Limited,10 digit numbers,29/07/2009
 8081 11,Allocated,Citrus Telecommunications Ltd,10 digit numbers,21/07/2006
@@ -7618,7 +7617,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8081 14,Allocated,Nowtel Wholesale Limited,10 digit numbers,26/01/2016
 8081 15,Allocated,08Direct Limited,10 digit numbers,11/05/2012
 8081 17,Allocated,TAP GATEWAY LTD,10 digit numbers,02/07/2020
-8081 18,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8081 18,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8081 19,Allocated,Firstsound Ltd,10 digit numbers,14/04/2011
 8081 20,Allocated,Magrathea Telecommunications Limited,10 digit numbers,01/07/2005
 8081 21,Allocated,EE Limited ( TM),10 digit numbers,21/02/2000
@@ -7638,29 +7637,29 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8081 36,Allocated,HAVENSTOKE COMMUNICATIONS LTD,10 digit numbers,17/03/2026
 8081 37,Allocated,Buzz Networks Limited,10 digit numbers,07/07/2006
 8081 38,Allocated,Star Europe Ltd,10 digit numbers,04/11/1997
-8081 39,Allocated,TalkTalk Communications Limited,10 digit numbers,25/03/2025
+8081 39,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8081 40,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8081 41,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8081 43,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8081 44,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8081 45,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
-8081 46,Allocated,TalkTalk Communications Limited,10 digit numbers,13/05/2009
-8081 47,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8081 46,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8081 47,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8081 48,Allocated,Plus Telecom Limited,10 digit numbers,18/01/2006
 8081 49,Allocated,Magrathea Telecommunications Limited,10 digit numbers,20/08/2009
 8081 50,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
 8081 52,Allocated,Redcentric Solutions Limited,10 digit numbers,25/05/2016
-8081 55,Allocated,TalkTalk Communications Limited,10 digit numbers,25/03/2025
+8081 55,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8081 56,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8081 58,Allocated,24 Seven Cloud Communications Ltd,10 digit numbers,07/10/2019
 8081 59,Allocated,Magrathea Telecommunications Limited,10 digit numbers,09/02/2011
 8081 60,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
-8081 61,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8081 61,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8081 62,Allocated,MANX TELECOM TRADING LIMITED,10 digit numbers,08/02/2017
 8081 63,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8081 64,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,24/07/2015
 8081 65,Allocated,Digital Space Group Limited,10 digit numbers,24/12/2015
-8081 66,Allocated,TalkTalk Communications Limited,10 digit numbers,25/03/2025
+8081 66,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8081 67,Allocated,Colt Technology Services,10 digit numbers,16/10/2000
 8081 68,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,04/12/2002
 8081 69,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,20/07/2006
@@ -7672,8 +7671,8 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8081 75,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,20/11/2017
 8081 77,Allocated,Spacetel UK Ltd,10 digit numbers,25/05/1999
 8081 78,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,07/05/2002
-8081 79,Allocated,TalkTalk Communications Limited,10 digit numbers,27/09/2011
-8081 80,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8081 79,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8081 80,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8081 81,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
 8081 82,Allocated,Digitech Solutions Global Limited,10 digit numbers,28/06/2012
 8081 83,Allocated,Served Up Limited,10 digit numbers,03/06/2008
@@ -7683,13 +7682,13 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8081 87,Allocated,Telecoms World Direct Limited,10 digit numbers,31/01/2007
 8081 88,Allocated,Six Degrees Technology Group Limited,10 digit numbers,16/09/2020
 8081 89,Allocated,Voxbone SA,10 digit numbers,19/06/2009
-8081 90,Allocated,Syntec Limited,10 digit numbers,13/12/1999
+8081 90,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8081 91,Allocated,BT,10 digit numbers,04/12/2013
 8081 92,Allocated,TTNC Limited,10 digit numbers,01/10/2013
 8081 95,Allocated,Visionate Ltd,10 digit numbers,02/05/2000
 8081 96,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,02/08/2016
-8081 97,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
-8081 98,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8081 97,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8081 98,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8081 99,Allocated,Nationwide Telephone Assistance Ltd,10 digit numbers,18/12/2007
 8082 00,Allocated,Vodafone Ltd (C&W),10 digit numbers,07/04/2025
 8082 02,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
@@ -7753,7 +7752,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8082 65,Allocated,Mi Telecom Limited,10 digit numbers,29/01/2014
 8082 67,Allocated,TTNC Limited,10 digit numbers,01/10/2013
 8082 68,Allocated,GTT-EMEA LTD,10 digit numbers,14/10/2021
-8082 70,Allocated,Syntec Limited,10 digit numbers,20/06/2012
+8082 70,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8082 71,Allocated,Magrathea Telecommunications Limited,10 digit numbers,20/08/2012
 8082 72,Allocated,FUSION TELECOM LTD,10 digit numbers,14/05/2020
 8082 73,Allocated,Magrathea Telecommunications Limited,10 digit numbers,09/04/2014
@@ -7766,7 +7765,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8082 80,Allocated,Simwood eSMS Limited,10 digit numbers,18/01/2007
 8082 81,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,22/06/2007
 8082 82,Allocated,Nextec UK Limited,10 digit numbers,26/11/2013
-8082 83,Allocated,TalkTalk Communications Limited,10 digit numbers,25/03/2025
+8082 83,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8082 84,Allocated,TelXL Limited,10 digit numbers,24/11/2008
 8082 85,Quarantined,,10 digit numbers,
 8082 87,Allocated,AQL Wholesale Ltd,10 digit numbers,04/03/2010
@@ -7898,11 +7897,11 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8085 99,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/06/2014
 8088 00,Allocated,BT,10 digit numbers,29/07/1998
 8088 01,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
-8088 02,Allocated,TalkTalk Communications Limited,10 digit numbers,08/01/2008
+8088 02,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8088 04,Allocated,Simwood eSMS Limited,10 digit numbers,19/07/2006
 8088 08,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8088 12,Allocated,BT,10 digit numbers,11/05/2010
-8089 00 0,Allocated,TalkTalk Communications Limited,10 digit numbers,08/10/2003
+8089 00 0,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8089 01 2,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8089 01 3,Allocated,Newtel Limited,10 digit numbers,16/04/2003
 8089 01 9,Allocated,Invosys Limited,10 digit numbers,28/06/2012
@@ -8016,25 +8015,25 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8431 78,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,19/06/2008
 8432 06,Allocated,Magrathea Telecommunications Limited,10 digit numbers,24/07/2008
 8432 07,Allocated,Bicom Systems EURL,10 digit numbers,23/07/2008
-8432 08,Allocated,TalkTalk Communications Limited,10 digit numbers,25/07/2008
+8432 08,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8432 09,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
-8432 10,Allocated,TalkTalk Communications Limited,10 digit numbers,05/05/2009
+8432 10,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8432 12,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8432 16,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8432 18,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8432 21,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8432 22,Allocated,Telecoms World Limited,10 digit numbers,04/09/2008
 8432 23,Allocated,Solutios Limited,10 digit numbers,15/09/2008
-8432 24,Allocated,TalkTalk Communications Limited,10 digit numbers,17/09/2008
-8432 25,Allocated,TalkTalk Communications Limited,10 digit numbers,17/09/2008
-8432 26,Allocated,TalkTalk Communications Limited,10 digit numbers,18/09/2008
+8432 24,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8432 25,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8432 26,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8432 27,Allocated,Call Stream Limited,10 digit numbers,03/10/2008
 8432 28,Allocated,Localphone Limited,10 digit numbers,07/10/2008
 8432 29,Allocated,Localphone Limited,10 digit numbers,07/10/2008
 8432 30,Allocated,Localphone Limited,10 digit numbers,07/10/2008
 8432 31,Allocated,Localphone Limited,10 digit numbers,07/10/2008
 8432 38,Allocated,Buzz Networks Limited,10 digit numbers,10/10/2008
-8432 47,Allocated,TalkTalk Communications Limited,10 digit numbers,27/10/2008
+8432 47,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8432 48,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8432 49,Allocated,Core Telecom Limited,10 digit numbers,17/11/2008
 8432 50,Allocated,Six Degrees Technology Group Limited,10 digit numbers,08/10/2020
@@ -8043,7 +8042,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8432 53,Allocated,Core Telecom Limited,10 digit numbers,17/11/2008
 8432 54,Allocated,TelXL Limited,10 digit numbers,30/10/2008
 8432 55,Allocated,Core Telecom Limited,10 digit numbers,17/11/2008
-8432 56,Allocated,TalkTalk Communications Limited,10 digit numbers,07/11/2013
+8432 56,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8432 57,Allocated,Core Telecom Limited,10 digit numbers,17/11/2008
 8432 58,Allocated,Core Telecom Limited,10 digit numbers,17/11/2008
 8432 59,Allocated,Core Telecom Limited,10 digit numbers,17/11/2008
@@ -8065,7 +8064,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8432 76,Allocated,Core Telecom Limited,10 digit numbers,03/05/2012
 8432 77,Allocated,Core Telecom Limited,10 digit numbers,03/05/2012
 8432 78,Allocated,Core Telecom Limited,10 digit numbers,17/11/2008
-8432 79,Allocated,TalkTalk Communications Limited,10 digit numbers,07/11/2013
+8432 79,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8432 80,Allocated,Digital Space Group Limited,10 digit numbers,24/12/2015
 8432 81,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
 8432 82,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
@@ -8116,18 +8115,18 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8433 28,Allocated,Wifinity Limited,10 digit numbers,17/02/2009
 8433 30,Allocated,Telappliant Limited,10 digit numbers,02/04/2009
 8433 45,Allocated,Resilient Limited,10 digit numbers,20/03/2009
-8433 51,Allocated,TalkTalk Communications Limited,10 digit numbers,05/05/2009
+8433 51,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8433 52,Allocated,4D Interactive Ltd,10 digit numbers,08/05/2009
 8433 53,Allocated,TelXL Limited,10 digit numbers,26/03/2009
-8433 54,Allocated,TalkTalk Communications Limited,10 digit numbers,24/03/2009
-8433 56,Allocated,TalkTalk Communications Limited,10 digit numbers,24/03/2009
-8433 57,Allocated,TalkTalk Communications Limited,10 digit numbers,21/05/2009
+8433 54,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8433 56,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8433 57,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8433 60,Allocated,4D Interactive Ltd,10 digit numbers,08/05/2009
 8433 61,Allocated,WAVECREST NETWORKS LIMITED,10 digit numbers,17/12/2019
 8433 62,Allocated,Planet Telecom Ltd,10 digit numbers,03/06/2009
 8433 63,Allocated,Virgin Media Limited,10 digit numbers,15/04/2009
 8433 64,Allocated,Virgin Media Limited,10 digit numbers,15/04/2009
-8433 65,Allocated,TalkTalk Communications Limited,10 digit numbers,24/03/2009
+8433 65,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8433 66,Allocated,GCI Network Solutions Limited,10 digit numbers,30/03/2017
 8433 68,Allocated,Sound Advertising Ltd,10 digit numbers,10/07/2009
 8433 69,Allocated,Sound Advertising Ltd,10 digit numbers,10/07/2009
@@ -8177,7 +8176,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8434 50,Allocated,24 Seven Communications Limited,10 digit numbers,09/11/2009
 8434 51,Allocated,Mi Telecom Limited,10 digit numbers,29/01/2014
 8434 52,Allocated,Mi Telecom Limited,10 digit numbers,29/01/2014
-8434 53,Allocated,TalkTalk Communications Limited,10 digit numbers,01/05/2014
+8434 53,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8434 54,Allocated,WAVECREST NETWORKS LIMITED,10 digit numbers,17/12/2019
 8434 55,Allocated,Telecoms World Limited,10 digit numbers,04/11/2009
 8434 56,Allocated,Windsor Telecom Limited,10 digit numbers,09/11/2009
@@ -8204,7 +8203,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8434 79,Allocated,Continuity Assured Limited,10 digit numbers,07/01/2010
 8434 80,Allocated,Promotions4All Ltd,10 digit numbers,23/12/2009
 8434 83,Allocated,Promotions4All Ltd,10 digit numbers,23/12/2009
-8434 87,Allocated,TalkTalk Communications Limited,10 digit numbers,14/01/2010
+8434 87,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8434 88,Allocated,Promotions4All Ltd,10 digit numbers,23/12/2009
 8434 90,Allocated,8x8 UK Limited,10 digit numbers,19/02/2010
 8434 93,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
@@ -8234,7 +8233,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8435 33,Allocated,24 Seven Communications Limited,10 digit numbers,11/05/2010
 8435 35,Allocated,24 Seven Communications Limited,10 digit numbers,11/05/2010
 8435 36,Allocated,Suretec Systems Ltd,10 digit numbers,02/06/2010
-8435 38,Allocated,TalkTalk Communications Limited,10 digit numbers,02/06/2010
+8435 38,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8435 44,Allocated,Core Telecom Limited,10 digit numbers,30/04/2014
 8435 47,Allocated,Numbers Telecom Limited,10 digit numbers,01/02/2016
 8435 48,Allocated,Numbers Telecom Limited,10 digit numbers,01/02/2016
@@ -8391,10 +8390,10 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8437 47,Allocated,Voicetec Systems Ltd,10 digit numbers,13/09/2011
 8437 49,Allocated,Voicetec Systems Ltd,10 digit numbers,13/09/2011
 8437 50,Allocated,Spacetel UK Ltd,10 digit numbers,29/09/2011
-8437 51,Allocated,TalkTalk Communications Limited,10 digit numbers,24/10/2011
+8437 51,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8437 52,Allocated,Spacetel UK Ltd,10 digit numbers,29/09/2011
 8437 53,Allocated,Spacetel UK Ltd,10 digit numbers,29/09/2011
-8437 54,Allocated,TalkTalk Communications Limited,10 digit numbers,24/10/2011
+8437 54,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8437 61,Allocated,Spacetel UK Ltd,10 digit numbers,29/09/2011
 8437 62,Allocated,Spacetel UK Ltd,10 digit numbers,29/09/2011
 8437 65,Allocated,Spacetel UK Ltd,10 digit numbers,29/09/2011
@@ -8415,7 +8414,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8438 12,Allocated,VoiceHost Limited,10 digit numbers,12/03/2012
 8438 13,Allocated,VoiceHost Limited,10 digit numbers,12/03/2012
 8438 14,Allocated,VoiceHost Limited,10 digit numbers,12/03/2012
-8438 16,Allocated,TalkTalk Communications Limited,10 digit numbers,29/10/2012
+8438 16,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8438 25,Allocated,Planet Telecom Ltd,10 digit numbers,18/01/2013
 8438 27,Allocated,Voxbone SA,10 digit numbers,18/01/2013
 8438 29,Allocated,Liquid 11 Limited,10 digit numbers,25/01/2013
@@ -8434,24 +8433,24 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8438 47,Allocated,Simple Call Limited,10 digit numbers,12/05/2022
 8438 49,Allocated,Telappliant Limited,10 digit numbers,16/04/2013
 8438 50,Allocated,Digital Select Limited,10 digit numbers,05/03/2013
-8438 51,Allocated,Twelve Telecom Limited,10 digit numbers,21/05/2013
+8438 51,Quarantined,,10 digit numbers,
 8438 53,Allocated,Cirrus Connects Limited,10 digit numbers,12/02/2014
-8438 54,Allocated,Twelve Telecom Limited,10 digit numbers,21/05/2013
+8438 54,Quarantined,,10 digit numbers,
 8438 55,Allocated,Third Party Formations Limited,10 digit numbers,16/07/2012
 8438 56,Allocated,Continuity Assured Limited,10 digit numbers,20/06/2013
-8438 57,Allocated,Twelve Telecom Limited,10 digit numbers,21/05/2013
+8438 57,Quarantined,,10 digit numbers,
 8438 58,Allocated,Jtec UK Limited,10 digit numbers,06/03/2013
 8438 59,Quarantined,,10 digit numbers,
-8438 61,Allocated,Twelve Telecom Limited,10 digit numbers,21/05/2013
-8438 64,Allocated,Twelve Telecom Limited,10 digit numbers,21/05/2013
+8438 61,Quarantined,,10 digit numbers,
+8438 64,Quarantined,,10 digit numbers,
 8438 65,Quarantined,,10 digit numbers,
 8438 66,Allocated,Numbers Telecom Limited,10 digit numbers,12/07/2012
-8438 67,Allocated,Twelve Telecom Limited,10 digit numbers,21/05/2013
+8438 67,Quarantined,,10 digit numbers,
 8438 68,Allocated,Numbers Telecom Limited,10 digit numbers,12/07/2012
 8438 69,Quarantined,,10 digit numbers,
 8438 70,Allocated,Numbers Telecom Limited,10 digit numbers,12/07/2012
 8438 72,Allocated,Numbers Telecom Limited,10 digit numbers,12/07/2012
-8438 73,Allocated,Twelve Telecom Limited,10 digit numbers,21/05/2013
+8438 73,Quarantined,,10 digit numbers,
 8438 74,Allocated,Numbers Telecom Limited,10 digit numbers,12/07/2012
 8438 75,Allocated,Internexus Networks Limited,10 digit numbers,18/04/2013
 8438 76,Allocated,FUSION TELECOM LTD,10 digit numbers,14/05/2020
@@ -8466,7 +8465,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8438 87,Quarantined,,10 digit numbers,
 8438 88,Allocated,Talk Numbers Ltd,10 digit numbers,27/02/2012
 8438 89,Allocated,Voice Simplified Limited,10 digit numbers,25/06/2013
-8438 90,Allocated,Twelve Telecom Limited,10 digit numbers,21/05/2013
+8438 90,Quarantined,,10 digit numbers,
 8438 92,Quarantined,,10 digit numbers,
 8438 94,Quarantined,,10 digit numbers,
 8438 95,Allocated,IOVOX Limited,10 digit numbers,28/01/2013
@@ -8478,9 +8477,9 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8439 09,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8439 10,Allocated,Nuso Cloud UK Limited,10 digit numbers,27/08/2013
 8439 11,Allocated,GCI Network Solutions Limited,10 digit numbers,26/02/2024
-8439 16,Allocated,TalkTalk Communications Limited,10 digit numbers,16/06/2015
-8439 17,Allocated,TalkTalk Communications Limited,10 digit numbers,16/06/2015
-8439 18,Allocated,TalkTalk Communications Limited,10 digit numbers,16/06/2015
+8439 16,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8439 17,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8439 18,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8439 19,Allocated,Redwood Technologies Ltd,10 digit numbers,15/11/2018
 8439 20,Allocated,Telemix Limited,10 digit numbers,26/02/2015
 8439 22,Allocated,Mi Telecom Limited,10 digit numbers,15/04/2014
@@ -8525,7 +8524,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8439 99,Allocated,Redwood Technologies Ltd,10 digit numbers,15/11/2018
 8440 03 2,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
 8440 06 6,Allocated,Square 1 Communications Limited,10 digit numbers,02/09/2014
-8440 40 0,Allocated,TalkTalk Communications Limited,10 digit numbers,08/10/2003
+8440 40 0,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8440 40 2,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8440 40 4,Allocated,BT,10 digit numbers,22/02/2000
 8440 40 5,Allocated,BT,10 digit numbers,22/02/2000
@@ -8533,9 +8532,9 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8440 41 2,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8440 41 6,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8440 41 9,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
-8440 43 3,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8440 43 3,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8440 44 6,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
-8440 44 7,Allocated,TalkTalk Communications Limited,10 digit numbers,14/10/2013
+8440 44 7,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8440 46 6,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8440 48 8,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8440 50 0,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
@@ -8560,7 +8559,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8440 91 0,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8440 92 3,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8440 94 6,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
-8440 95 5,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8440 95 5,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8440 96 1,Allocated,Telecom2 Limited,10 digit numbers,29/07/2009
 8440 96 7,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
 8440 97 0,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
@@ -8572,7 +8571,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8442 00,Allocated,Connect Telecom UK Limited,10 digit numbers,09/11/2005
 8442 01,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8442 02,Allocated,TAP GATEWAY LTD,10 digit numbers,02/07/2020
-8442 04,Allocated,Syntec Limited,10 digit numbers,31/01/2007
+8442 04,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8442 06,Allocated,Citrus Telecommunications Ltd,10 digit numbers,07/03/2007
 8442 07,Allocated,Relax Telecom Limited,10 digit numbers,09/02/2009
 8442 08,Allocated,Citrus Telecommunications Ltd,10 digit numbers,19/09/2019
@@ -8602,8 +8601,8 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8442 44,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8442 45,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8442 47,Allocated,Windsor Telecom Limited,10 digit numbers,13/06/2011
-8442 48,Allocated,TalkTalk Communications Limited,10 digit numbers,22/06/2007
-8442 49,Allocated,TalkTalk Communications Limited,10 digit numbers,22/06/2007
+8442 48,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8442 49,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8442 51,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8442 52,Allocated,Nextec UK Limited,10 digit numbers,26/11/2013
 8442 54,Allocated,Verizon UK Limited,10 digit numbers,15/08/2006
@@ -8682,7 +8681,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8443 41,Allocated,ETC Telecom Limited,10 digit numbers,03/09/2007
 8443 42,Allocated,ETC Telecom Limited,10 digit numbers,03/09/2007
 8443 44,Allocated,Alphatalk Limited,10 digit numbers,05/09/2007
-8443 46,Allocated,TalkTalk Communications Limited,10 digit numbers,19/09/2007
+8443 46,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8443 47,Allocated,(AQ) LIMITED,10 digit numbers,28/09/2012
 8443 48,Allocated,(AQ) LIMITED,10 digit numbers,28/09/2012
 8443 49,Allocated,(AQ) LIMITED,10 digit numbers,28/09/2012
@@ -8703,11 +8702,11 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8443 67,Allocated,(AQ) LIMITED,10 digit numbers,28/09/2012
 8443 69,Allocated,Orange Business Holdings UK Limited,10 digit numbers,26/02/2013
 8443 70,Allocated,WAVECREST NETWORKS LIMITED,10 digit numbers,17/12/2019
-8443 71,Allocated,TalkTalk Communications Limited,10 digit numbers,30/10/2007
-8443 72,Allocated,TalkTalk Communications Limited,10 digit numbers,30/10/2007
+8443 71,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8443 72,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8443 73,Quarantined,,10 digit numbers,
 8443 74,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,23/03/2021
-8443 75,Allocated,TalkTalk Communications Limited,10 digit numbers,30/10/2007
+8443 75,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8443 76,Allocated,AQL Wholesale Ltd,10 digit numbers,15/07/2009
 8443 77,Quarantined,,10 digit numbers,
 8443 78,Allocated,Buzz Networks Limited,10 digit numbers,14/07/2009
@@ -8719,20 +8718,20 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8443 84,Allocated,Voiceflex Limited,10 digit numbers,08/10/2007
 8443 85,Allocated,Sound Advertising Ltd,10 digit numbers,30/10/2007
 8443 86,Allocated,Square Systems Limited,10 digit numbers,25/10/2007
-8443 87,Allocated,TalkTalk Communications Limited,10 digit numbers,16/10/2007
+8443 87,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8443 88,Quarantined,,10 digit numbers,
 8443 89,Quarantined,,10 digit numbers,
 8443 90,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8443 91,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8443 94,Allocated,Invade International Ltd,10 digit numbers,13/01/2016
 8443 95,Allocated,Virgin Media Limited,10 digit numbers,12/11/2004
-8443 96,Allocated,Syntec Limited,10 digit numbers,21/12/2004
+8443 96,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8443 97,Allocated,Fuse 2 Communications Ltd,10 digit numbers,22/01/2024
 8443 98,Allocated,ETC Telecom Limited,10 digit numbers,31/08/2007
 8444 02,Allocated,Call Stream Limited,10 digit numbers,20/02/2007
 8444 04,Allocated,Telecom 10 Ltd,10 digit numbers,25/11/2009
 8444 05,Allocated,Newtel Limited,10 digit numbers,16/04/2003
-8444 06,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8444 06,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8444 09,Allocated,TelXL Limited,10 digit numbers,11/06/2003
 8444 10,Allocated,Datazero Ltd,10 digit numbers,19/10/2010
 8444 11,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
@@ -8760,22 +8759,22 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8444 46,Allocated,4D Interactive Ltd,10 digit numbers,04/11/2011
 8444 48,Allocated,Dynamic Mobile Billing Limited,10 digit numbers,05/07/2001
 8444 50,Allocated,Invade International Ltd,10 digit numbers,13/01/2016
-8444 53,Allocated,TalkTalk Communications Limited,10 digit numbers,10/03/2006
+8444 53,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8444 54,Allocated,Premier Voicemail Ltd,10 digit numbers,05/12/2001
 8444 56,Allocated,Alphatalk Limited,10 digit numbers,30/01/2014
 8444 60,Allocated,Redcentric Solutions Limited,10 digit numbers,25/05/2016
 8444 62,Allocated,Connect Telecom UK Limited,10 digit numbers,07/08/2002
-8444 63,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8444 63,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8444 69,Allocated,Newtel Limited,10 digit numbers,16/04/2003
 8444 72,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
 8444 75,Allocated,Lycatel (Ireland) Limited,10 digit numbers,01/03/2006
 8444 76,Allocated,Daotec Ltd,10 digit numbers,27/04/2005
-8444 77,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8444 77,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8444 78,Allocated,Digital Mail Limited,10 digit numbers,14/08/2003
 8444 79,Allocated,Call Stream Limited,10 digit numbers,11/02/2011
 8444 80,Allocated,Vocalis Telecom,10 digit numbers,03/11/2001
 8444 81,Allocated,Virgin Media Limited,10 digit numbers,12/11/2004
-8444 82,Allocated,Syntec Limited,10 digit numbers,04/12/2003
+8444 82,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8444 84,Allocated,Magrathea Telecommunications Limited,10 digit numbers,17/01/2002
 8444 88,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8444 90,Allocated,TeleWare Group Limited,10 digit numbers,26/11/2008
@@ -8785,7 +8784,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8444 95,Allocated,WAVECREST NETWORKS LIMITED,10 digit numbers,17/12/2019
 8444 96,Allocated,24 Seven Communications Limited,10 digit numbers,17/03/2008
 8444 98,Allocated,4D Interactive Ltd,10 digit numbers,24/07/2007
-8444 99,Allocated,TalkTalk Communications Limited,10 digit numbers,28/06/2005
+8444 99,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8445 00,Allocated,Flextel Limited,10 digit numbers,16/06/2000
 8445 01,Allocated,Citrus Telecommunications Ltd,10 digit numbers,11/07/2014
 8445 02,Allocated,TTNC Limited,10 digit numbers,02/10/2013
@@ -8794,7 +8793,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8445 07,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8445 09,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8445 10,Allocated,ETC Telecom Limited,10 digit numbers,03/09/2007
-8445 11,Allocated,Syntec Limited,10 digit numbers,21/12/2004
+8445 11,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8445 12,Allocated,TTNC Limited,10 digit numbers,02/10/2013
 8445 13,Allocated,Atlas Interactive Group Limited,10 digit numbers,28/10/2005
 8445 14,Allocated,TelNG Limited,10 digit numbers,28/01/2008
@@ -8841,7 +8840,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8445 71,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
 8445 72,Allocated,A2B Telecom Limited,10 digit numbers,19/10/2011
 8445 73,Allocated,Call Stream Limited,10 digit numbers,20/02/2007
-8445 76,Allocated,TalkTalk Communications Limited,10 digit numbers,26/03/2007
+8445 76,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8445 77,Allocated,Call Stream Limited,10 digit numbers,30/08/2012
 8445 78,Allocated,WAVECREST NETWORKS LIMITED,10 digit numbers,17/12/2019
 8445 79,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
@@ -8927,10 +8926,10 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8446 98,Quarantined,,10 digit numbers,
 8446 99,Quarantined,,10 digit numbers,
 8447 00,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
-8447 01,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8447 01,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8447 03,Allocated,Newtel Limited,10 digit numbers,16/04/2003
 8447 04,Allocated,Magrathea Telecommunications Limited,10 digit numbers,16/03/2002
-8447 05,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8447 05,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8447 06,Allocated,TelXL Limited,10 digit numbers,11/06/2003
 8447 07,Allocated,Digitech Solutions Global Limited,10 digit numbers,07/05/2008
 8447 09,Allocated,WAVECREST NETWORKS LIMITED,10 digit numbers,17/12/2019
@@ -8970,9 +8969,9 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8447 64,Allocated,Digital Space Group Limited,10 digit numbers,24/12/2015
 8447 65,Allocated,Babble Cloud (SUI) Limited,10 digit numbers,17/02/2005
 8447 66,Allocated,Barritec Limited,10 digit numbers,17/12/2015
-8447 67,Allocated,Syntec Limited,10 digit numbers,26/03/2008
+8447 67,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8447 68,Allocated,24 Seven Communications Limited,10 digit numbers,12/09/2011
-8447 70,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8447 70,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8447 71,Allocated,Microtalk Europe Limited,10 digit numbers,10/03/2016
 8447 72,Allocated,Flextel Limited,10 digit numbers,23/01/2006
 8447 73,Allocated,Digitech Solutions Global Limited,10 digit numbers,07/05/2008
@@ -9006,7 +9005,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8448 12,Allocated,Flextel Limited,10 digit numbers,23/01/2006
 8448 13,Allocated,Fubra Limited,10 digit numbers,07/02/2007
 8448 14,Allocated,Fubra Limited,10 digit numbers,07/02/2007
-8448 15,Allocated,TalkTalk Communications Limited,10 digit numbers,20/12/2006
+8448 15,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8448 16,Allocated,Fubra Limited,10 digit numbers,07/02/2007
 8448 17,Allocated,Fubra Limited,10 digit numbers,07/02/2007
 8448 18,Allocated,TTNC Limited,10 digit numbers,02/10/2013
@@ -9015,7 +9014,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8448 22,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8448 23,Allocated,Magrathea Telecommunications Limited,10 digit numbers,24/02/2011
 8448 24,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
-8448 26,Allocated,TalkTalk Communications Limited,10 digit numbers,23/02/2007
+8448 26,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8448 27,Allocated,Telecom 10 Ltd,10 digit numbers,25/11/2009
 8448 29,Allocated,Daisy Communications Ltd,10 digit numbers,17/12/2010
 8448 31,Allocated,Swiftnet Limited,10 digit numbers,01/04/2003
@@ -9028,20 +9027,20 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8448 40,Allocated,Windsor Telecom Limited,10 digit numbers,24/01/2002
 8448 42,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8448 43,Allocated,Telecom 10 Ltd,10 digit numbers,25/11/2009
-8448 44,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8448 44,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8448 46,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,20/07/2006
-8448 47,Allocated,TalkTalk Communications Limited,10 digit numbers,23/02/2007
+8448 47,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8448 48,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8448 49,Allocated,Daisy Communications Ltd,10 digit numbers,17/12/2010
 8448 50,Allocated,Windsor Telecom Limited,10 digit numbers,30/03/2011
 8448 51,Allocated,Telecom 10 Ltd,10 digit numbers,25/11/2009
 8448 54,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8448 55,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
-8448 56,Allocated,TalkTalk Communications Limited,10 digit numbers,23/02/2007
+8448 56,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8448 57,Allocated,Telecom 10 Ltd,10 digit numbers,25/11/2009
 8448 58,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8448 59,Allocated,Daisy Communications Ltd,10 digit numbers,17/12/2010
-8448 60,Allocated,TalkTalk Communications Limited,10 digit numbers,14/10/2013
+8448 60,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8448 61,Allocated,Connect Telecom UK Limited,10 digit numbers,07/03/2003
 8448 62,Allocated,Swiftnet Limited,10 digit numbers,01/04/2003
 8448 63,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
@@ -9053,7 +9052,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8448 72,Allocated,Telecom 10 Ltd,10 digit numbers,25/11/2009
 8448 73,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8448 74,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
-8448 75,Allocated,TalkTalk Communications Limited,10 digit numbers,26/03/2007
+8448 75,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8448 77,Allocated,Relax Telecom Limited,10 digit numbers,09/02/2009
 8448 79,Allocated,BT,10 digit numbers,11/12/2006
 8448 80,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/12/2003
@@ -9074,11 +9073,11 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8449 02,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8449 04,Allocated,WAVECREST NETWORKS LIMITED,10 digit numbers,17/12/2019
 8449 06,Allocated,WAVECREST NETWORKS LIMITED,10 digit numbers,17/12/2019
-8449 07,Allocated,TalkTalk Communications Limited,10 digit numbers,19/09/2007
+8449 07,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8449 09,Allocated,IV Response Limited,10 digit numbers,09/03/2002
 8449 10,Allocated,Magrathea Telecommunications Limited,10 digit numbers,27/07/2007
 8449 11,Allocated,Invade International Ltd,10 digit numbers,13/01/2016
-8449 12,Allocated,Syntec Limited,10 digit numbers,21/12/2004
+8449 12,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8449 13,Allocated,Lycatel (Ireland) Limited,10 digit numbers,01/03/2006
 8449 14,Allocated,Babble Cloud (SUI) Limited,10 digit numbers,17/02/2005
 8449 15,Allocated,Digital Space Group Limited,10 digit numbers,24/12/2015
@@ -9131,7 +9130,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8449 77,Allocated,Call Stream Limited,10 digit numbers,11/02/2011
 8449 78,Allocated,Alphatalk Limited,10 digit numbers,30/01/2014
 8449 79,Allocated,Magrathea Telecommunications Limited,10 digit numbers,08/09/2003
-8449 80,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8449 80,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8449 84,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8449 85,Allocated,WAVECREST NETWORKS LIMITED,10 digit numbers,17/12/2019
 8449 86,Allocated,Magrathea Telecommunications Limited,10 digit numbers,08/09/2003
@@ -9157,7 +9156,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8450 09,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8450 10,Allocated,Lumen Technologies UK Limited,10 digit numbers,01/09/1997
 8450 11,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
-8450 13,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8450 13,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8450 14,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8450 15,Allocated,Lumen Technologies UK Limited,10 digit numbers,01/09/1997
 8450 16,Allocated,Global Electroteks Ltd,10 digit numbers,16/02/2001
@@ -9178,7 +9177,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8450 32,Allocated,24 Seven Communications Limited,10 digit numbers,12/09/2011
 8450 33,Allocated,KDDI Europe Ltd,10 digit numbers,06/08/1999
 8450 34,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,24/06/2002
-8450 35,Allocated,Twelve Telecom Limited,10 digit numbers,22/02/2017
+8450 35,Quarantined,,10 digit numbers,
 8450 36,Allocated,BT,10 digit numbers,03/05/2024
 8450 38,Allocated,TeleWare Group Limited,10 digit numbers,20/02/2013
 8450 39,Allocated,Lumen Technologies UK Limited,10 digit numbers,01/09/1997
@@ -9231,14 +9230,14 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8450 89,Allocated,Verizon UK Limited,10 digit numbers,23/07/1997
 8450 90,Allocated,Orange Business Holdings UK Limited,10 digit numbers,26/02/2013
 8450 91,Allocated,Voicetec Systems Ltd,10 digit numbers,27/01/2003
-8450 92,Allocated,Syntec Limited,10 digit numbers,14/02/2000
+8450 92,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8450 93,Allocated,Patoy Ltd,10 digit numbers,16/08/2000
 8450 94,Allocated,Nexus Telecommunications Limited,10 digit numbers,05/04/2005
 8450 95,Allocated,Datazero Ltd,10 digit numbers,19/10/2010
 8450 96,Allocated,Media Telecom Ltd,10 digit numbers,23/06/2010
 8450 97,Allocated,EE Limited (Orange),10 digit numbers,17/07/1997
 8450 98,Allocated,Mintaka Limited,10 digit numbers,05/03/2010
-8450 99,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8450 99,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8451 00,Allocated,Verizon UK Limited,10 digit numbers,16/09/1997
 8451 01,Allocated,Verizon UK Limited,10 digit numbers,16/09/1997
 8451 02,Allocated,Verizon UK Limited,10 digit numbers,16/09/1997
@@ -9267,12 +9266,12 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8451 27,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8451 28,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8451 29,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
-8451 30,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8451 30,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8451 31,Allocated,Redcentric Solutions Limited,10 digit numbers,25/05/2016
 8451 32,Allocated,TAP GATEWAY LTD,10 digit numbers,02/07/2020
 8451 34,Allocated,Numbers Telecom Limited,10 digit numbers,12/07/2012
 8451 35,Allocated,Daotec Ltd,10 digit numbers,27/04/2005
-8451 36,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8451 36,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8451 39,Allocated,Invoco Ltd,10 digit numbers,22/09/2010
 8451 40,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
 8451 41,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
@@ -9301,31 +9300,31 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8451 66,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8451 68,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8451 70,Allocated,Budget Numbers Limited,10 digit numbers,06/08/2004
-8451 72,Allocated,TalkTalk Communications Limited,10 digit numbers,20/03/2009
+8451 72,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8451 73,Allocated,Media Telecom Ltd,10 digit numbers,23/06/2010
 8451 74,Allocated,Telecom2 Limited,10 digit numbers,29/07/2009
 8451 75,Allocated,TGL Services (UK) Ltd,10 digit numbers,02/02/2015
 8451 76,Allocated,Dynamic Mobile Billing Limited,10 digit numbers,02/05/2006
 8451 77,Allocated,Digital Space Group Limited,10 digit numbers,24/12/2015
 8451 78,Allocated,TelNG Limited,10 digit numbers,11/05/2017
-8451 79,Allocated,TalkTalk Communications Limited,10 digit numbers,27/09/2011
+8451 79,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8451 80,Allocated,Digital Space Group Limited,10 digit numbers,24/12/2015
 8451 81,Allocated,TelNG Limited,10 digit numbers,11/05/2017
 8451 82,Allocated,24 Seven Communications Limited,10 digit numbers,16/10/2015
 8451 83,Allocated,Calltracks Limited,10 digit numbers,03/02/2014
-8451 84,Allocated,TalkTalk Communications Limited,10 digit numbers,20/12/2006
+8451 84,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8451 85,Allocated,InTouch Communication Services Limited,10 digit numbers,13/05/2003
 8451 86,Allocated,CFL Communications Ltd,10 digit numbers,28/03/2006
 8451 87,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,29/05/2013
-8451 89,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8451 89,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8451 90,Allocated,Nexus Telecommunications Limited,10 digit numbers,05/04/2005
 8451 91,Allocated,Plus Telecom Limited,10 digit numbers,18/01/2006
 8451 93,Allocated,Citrus Telecommunications Ltd,10 digit numbers,28/08/2002
-8451 94,Allocated,TalkTalk Communications Limited,10 digit numbers,07/03/2007
+8451 94,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8451 95,Allocated,New Call Telecom Limited,10 digit numbers,18/11/2014
 8451 96,Allocated,Virgin Media Limited,10 digit numbers,10/09/1997
 8451 97,Allocated,Alnitak GmbH,10 digit numbers,25/02/2015
-8451 99,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8451 99,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8452 00,Allocated,Daisy Communications Ltd,10 digit numbers,21/12/2010
 8452 01,Allocated,Daisy Communications Ltd,10 digit numbers,21/12/2010
 8452 02,Allocated,Daisy Communications Ltd,10 digit numbers,21/12/2010
@@ -9342,13 +9341,13 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8452 14,Allocated,C2C Limited,10 digit numbers,07/10/2003
 8452 15,Allocated,Vodafone Ltd (C&W),10 digit numbers,22/09/2023
 8452 16,Allocated,DRD Communications Limited,10 digit numbers,07/09/2004
-8452 17,Allocated,TalkTalk Communications Limited,10 digit numbers,19/04/2007
+8452 17,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8452 18,Allocated,Call Stream Limited,10 digit numbers,22/08/2005
-8452 19,Allocated,TalkTalk Communications Limited,10 digit numbers,19/04/2007
+8452 19,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8452 20,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8452 21,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8452 22,Allocated,Planet Telecom Ltd,10 digit numbers,09/10/2012
-8452 23,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8452 23,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8452 24,Allocated,Barritel Limited,10 digit numbers,27/07/2006
 8452 25,Allocated,Dynamic Mobile Billing Limited,10 digit numbers,28/01/2000
 8452 26,Allocated,Nexus Telecommunications Limited,10 digit numbers,12/11/2002
@@ -9356,12 +9355,12 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8452 28,Allocated,8x8 UK Limited,10 digit numbers,11/12/2009
 8452 29,Allocated,Citrus Telecommunications Ltd,10 digit numbers,11/07/2014
 8452 30,Allocated,Windsor Telecom Limited,10 digit numbers,24/01/2002
-8452 31,Allocated,TalkTalk Communications Limited,10 digit numbers,05/05/2006
+8452 31,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8452 32,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8452 33,Allocated,Visionate Ltd,10 digit numbers,14/10/1999
 8452 34,Allocated,Virgin Media Limited,10 digit numbers,11/08/1997
 8452 35,Allocated,Suretec Systems Ltd,10 digit numbers,25/11/2011
-8452 39,Allocated,TalkTalk Communications Limited,10 digit numbers,05/05/2006
+8452 39,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8452 40,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8452 41,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,13/02/2002
 8452 42,Allocated,CALLABLE LIMITED,10 digit numbers,19/01/2024
@@ -9369,20 +9368,20 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8452 45,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
 8452 46,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8452 47,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
-8452 49,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8452 50,Allocated,TalkTalk Communications Limited,10 digit numbers,19/12/2008
+8452 49,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8452 50,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8452 51,Allocated,Redcentric Solutions Limited,10 digit numbers,25/05/2016
 8452 52,Quarantined,,10 digit numbers,
 8452 57,Allocated,Telecoms World Limited,10 digit numbers,20/03/2002
 8452 58,Allocated,Digital Space Group Limited,10 digit numbers,28/06/2005
 8452 59,Allocated,Commi Holdings Limited,10 digit numbers,16/11/2016
 8452 60,Allocated,Windsor Telecom Limited,10 digit numbers,23/09/2004
-8452 61,Allocated,TalkTalk Communications Limited,10 digit numbers,05/05/2006
+8452 61,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8452 62,Allocated,Spitfire Network Services Limited,10 digit numbers,24/07/2002
-8452 63,Allocated,TalkTalk Communications Limited,10 digit numbers,07/03/2007
+8452 63,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8452 65,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8452 66,Allocated,BT,10 digit numbers,07/02/2005
-8452 67,Allocated,TalkTalk Communications Limited,10 digit numbers,20/10/2006
+8452 67,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8452 68,Allocated,BT,10 digit numbers,25/08/2005
 8452 69,Allocated,Barritel Limited,10 digit numbers,26/11/2013
 8452 70,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
@@ -9404,11 +9403,11 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8452 88,Allocated,Barritec Limited,10 digit numbers,31/10/2012
 8452 89,Allocated,Business Broadcast Communications Limited,10 digit numbers,19/10/2009
 8452 90,Allocated,Telecom 10 Ltd,10 digit numbers,25/11/2009
-8452 91,Allocated,TalkTalk Communications Limited,10 digit numbers,20/12/2006
-8452 93,Allocated,TalkTalk Communications Limited,10 digit numbers,19/04/2007
+8452 91,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8452 93,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8452 94,Allocated,Barritel Limited,10 digit numbers,26/11/2013
 8452 95,Allocated,Nexus Telecommunications Limited,10 digit numbers,01/10/2007
-8452 96,Allocated,TalkTalk Communications Limited,10 digit numbers,05/05/2006
+8452 96,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8452 97,Quarantined,,10 digit numbers,
 8452 99,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8453 00,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
@@ -9424,7 +9423,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8453 10,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8453 11,Allocated,Citrus Telecommunications Ltd,10 digit numbers,30/06/2006
 8453 12,Allocated,Alnitak GmbH,10 digit numbers,25/02/2015
-8453 13,Allocated,TalkTalk Communications Limited,10 digit numbers,21/02/2008
+8453 13,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8453 14,Allocated,Magrathea Telecommunications Limited,10 digit numbers,09/02/2015
 8453 15,Allocated,IV Response Limited,10 digit numbers,11/03/2004
 8453 16,Allocated,M247 Ltd,10 digit numbers,18/05/2015
@@ -9439,21 +9438,21 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8453 26,Allocated,InTouch Communication Services Limited,10 digit numbers,15/02/2016
 8453 27,Allocated,Nuso Cloud UK Limited,10 digit numbers,25/06/2015
 8453 29,Allocated,I.T Communications Limited,10 digit numbers,20/05/2015
-8453 30,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8453 30,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8453 31,Allocated,IV Response Limited,10 digit numbers,09/03/2002
 8453 32,Allocated,Promotions4All Ltd,10 digit numbers,23/12/2009
 8453 33,Allocated,Sky UK Limited,10 digit numbers,11/12/2013
 8453 34,Allocated,Colt Technology Services,10 digit numbers,19/08/2015
 8453 35,Allocated,Premiere Communications Inc,10 digit numbers,18/05/1998
-8453 37,Allocated,TalkTalk Communications Limited,10 digit numbers,15/08/2005
-8453 38,Allocated,TalkTalk Communications Limited,10 digit numbers,15/08/2005
+8453 37,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8453 38,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8453 40,Allocated,Invosys Limited,10 digit numbers,28/06/2012
 8453 41,Allocated,Numbers Telecom Limited,10 digit numbers,01/02/2016
 8453 43,Allocated,Sky UK Limited,10 digit numbers,11/12/2013
 8453 44,Allocated,Elitetele.Com Limited,10 digit numbers,04/10/2002
-8453 45,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8453 45,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8453 46,Allocated,Calltracks Limited,10 digit numbers,29/07/2013
-8453 47,Allocated,TalkTalk Communications Limited,10 digit numbers,11/01/2006
+8453 47,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8453 48,Allocated,Magrathea Telecommunications Limited,10 digit numbers,03/08/2015
 8453 49,Allocated,FEBO Telecom Limited,10 digit numbers,10/08/2015
 8453 50,Allocated,Colt Technology Services,10 digit numbers,21/10/1997
@@ -9466,21 +9465,21 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8453 58,Allocated,Colt Technology Services,10 digit numbers,21/10/1997
 8453 59,Allocated,Colt Technology Services,10 digit numbers,21/10/1997
 8453 60,Allocated,Colt Technology Services,10 digit numbers,16/10/2000
-8453 62,Allocated,TalkTalk Communications Limited,10 digit numbers,05/05/2006
+8453 62,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8453 63,Allocated,Commi Holdings Limited,10 digit numbers,16/11/2016
 8453 64,Allocated,Number Services Ltd.,10 digit numbers,22/11/2018
-8453 65,Allocated,TalkTalk Communications Limited,10 digit numbers,19/01/2004
+8453 65,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8453 66,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8453 67,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
-8453 68,Allocated,TalkTalk Communications Limited,10 digit numbers,06/09/2006
+8453 68,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8453 69,Allocated,DRD Communications Limited,10 digit numbers,05/10/2023
 8453 70,Allocated,Windsor Telecom Limited,10 digit numbers,30/03/2011
-8453 71,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8453 72,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8453 73,Allocated,TalkTalk Communications Limited,10 digit numbers,16/12/2004
+8453 71,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8453 72,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8453 73,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8453 74,Allocated,Barritel Limited,10 digit numbers,26/11/2013
-8453 75,Allocated,TalkTalk Communications Limited,10 digit numbers,30/01/2006
-8453 76,Allocated,TalkTalk Communications Limited,10 digit numbers,20/10/2006
+8453 75,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8453 76,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8453 77,Allocated,Lumen Technologies UK Limited,10 digit numbers,20/04/1999
 8453 78,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8453 79,Allocated,London Central Communications Ltd,10 digit numbers,11/12/2006
@@ -9492,7 +9491,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8453 86,Allocated,Nextec UK Limited,10 digit numbers,26/11/2013
 8453 87,Allocated,Nodemax Limited,10 digit numbers,03/05/2007
 8453 88,Allocated,Barritel Limited,10 digit numbers,10/12/2015
-8453 89,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8453 89,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8453 90,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8453 92,Allocated,Dial 9 Communications Limited,10 digit numbers,17/05/2016
 8453 93,Allocated,Fluency Communications Ltd,10 digit numbers,23/09/2013
@@ -9503,12 +9502,12 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8453 99,Allocated,Eircom (UK) Limited,10 digit numbers,31/01/2000
 8454 00,Allocated,Nexus Telecommunications Limited,10 digit numbers,05/04/2005
 8454 01,Allocated,Colt Technology Services,10 digit numbers,24/12/2002
-8454 02,Allocated,TalkTalk Communications Limited,10 digit numbers,16/12/2004
+8454 02,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8454 03,Allocated,4D Interactive Ltd,10 digit numbers,16/12/2005
 8454 04,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8454 06,Allocated,Alnitak GmbH,10 digit numbers,25/02/2015
 8454 07,Allocated,TelNG Limited,10 digit numbers,11/05/2017
-8454 08,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8454 08,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8454 09,Allocated,Nexus Telecommunications Limited,10 digit numbers,05/04/2005
 8454 10,Allocated,Lumen Technologies UK Limited,10 digit numbers,24/08/1998
 8454 12,Allocated,EE Limited ( TM),10 digit numbers,21/02/2000
@@ -9519,7 +9518,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8454 18,Allocated,Kalnet4U Ltd,10 digit numbers,29/01/2016
 8454 19,Allocated,Central Technology Limited,10 digit numbers,08/07/2015
 8454 21,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
-8454 22,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8454 22,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8454 23,Allocated,TelXL Limited,10 digit numbers,09/05/2024
 8454 24,Allocated,BT,10 digit numbers,05/10/2001
 8454 25,Allocated,Resilient Limited,10 digit numbers,01/06/2006
@@ -9527,12 +9526,12 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8454 27,Allocated,Liquid 11 Limited,10 digit numbers,23/04/2015
 8454 28,Allocated,Westend Telecoms Ltd,10 digit numbers,21/12/2015
 8454 30,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
-8454 31,Allocated,TalkTalk Communications Limited,10 digit numbers,20/10/2006
+8454 31,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8454 33,Allocated,Chess Limited,10 digit numbers,10/04/2018
 8454 34,Allocated,TelXL Limited,10 digit numbers,07/02/2002
 8454 35,Allocated,SYNTURA GROUP LIMITED,10 digit numbers,26/04/2004
 8454 36,Allocated,Relax Telecom Limited,10 digit numbers,18/11/2014
-8454 37,Allocated,TalkTalk Communications Limited,10 digit numbers,19/04/2007
+8454 37,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8454 38,Allocated,Westend Telecoms Ltd,10 digit numbers,21/12/2015
 8454 39,Allocated,Westend Telecoms Ltd,10 digit numbers,22/12/2015
 8454 40,Allocated,Vodafone Limited,10 digit numbers,17/07/1997
@@ -9546,14 +9545,14 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8454 48,Allocated,Vodafone Limited,10 digit numbers,17/07/1997
 8454 49,Allocated,Vodafone Limited,10 digit numbers,17/07/1997
 8454 50,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,04/12/2002
-8454 51,Allocated,TalkTalk Communications Limited,10 digit numbers,14/10/2013
+8454 51,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8454 52,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
 8454 53,Allocated,DRD Communications Limited,10 digit numbers,05/10/2023
 8454 54,Allocated,Virgin Media Limited,10 digit numbers,04/11/1997
 8454 55,Allocated,Virgin Media Limited,10 digit numbers,04/11/1997
-8454 56,Allocated,TalkTalk Communications Limited,10 digit numbers,15/10/2013
+8454 56,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8454 57,Allocated,Served Up Limited,10 digit numbers,03/06/2008
-8454 58,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8454 58,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8454 59,Allocated,Telecoms World Limited,10 digit numbers,06/02/2007
 8454 60,Allocated,Windsor Telecom Limited,10 digit numbers,14/06/2006
 8454 63,Allocated,Barritel Limited,10 digit numbers,27/07/2006
@@ -9567,8 +9566,8 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8454 75,Allocated,Barritel Limited,10 digit numbers,27/07/2006
 8454 76,Allocated,Square Systems Limited,10 digit numbers,01/07/2014
 8454 77,Allocated,Square Systems Limited,10 digit numbers,03/07/2006
-8454 78,Allocated,TalkTalk Communications Limited,10 digit numbers,06/09/2006
-8454 81,Allocated,TalkTalk Communications Limited,10 digit numbers,07/03/2007
+8454 78,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8454 81,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8454 82,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8454 84,Allocated,Barritel Limited,10 digit numbers,14/12/2001
 8454 85,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
@@ -9576,7 +9575,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8454 87,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8454 88,Allocated,Microtalk Europe Limited,10 digit numbers,10/03/2016
 8454 90,Allocated,Invade International Ltd,10 digit numbers,13/01/2016
-8454 91,Allocated,TalkTalk Communications Limited,10 digit numbers,20/12/2006
+8454 91,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8454 93,Quarantined,,10 digit numbers,
 8454 94,Allocated,Buzz Networks Limited,10 digit numbers,24/07/2007
 8454 96,Allocated,Barritel Limited,10 digit numbers,26/11/2013
@@ -9617,7 +9616,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8455 35,Allocated,Dark Group Limited,10 digit numbers,28/03/2008
 8455 39,Allocated,Invade International Ltd,10 digit numbers,13/01/2016
 8455 42,Allocated,Bicom Systems EURL,10 digit numbers,23/07/2008
-8455 43,Allocated,TalkTalk Communications Limited,10 digit numbers,24/07/2008
+8455 43,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8455 44,Allocated,Inet Telecoms Ltd (Voipfone),10 digit numbers,14/08/2008
 8455 47,Allocated,Buzz Networks Limited,10 digit numbers,03/09/2008
 8455 48,Allocated,Telecoms World Limited,10 digit numbers,04/09/2008
@@ -9644,7 +9643,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8455 76,Allocated,HAVENSTOKE COMMUNICATIONS LTD,10 digit numbers,17/03/2026
 8455 77,Allocated,Aloha Telecommunications Ltd,10 digit numbers,18/08/2011
 8455 78,Allocated,Nexbridge Communications Limited,10 digit numbers,10/01/2012
-8455 80,Allocated,Twelve Telecom Limited,10 digit numbers,21/05/2013
+8455 80,Quarantined,,10 digit numbers,
 8455 82,Allocated,TTNC Limited,10 digit numbers,03/10/2013
 8455 83,Allocated,BT,10 digit numbers,08/12/2004
 8455 84,Allocated,BT,10 digit numbers,08/12/2004
@@ -9668,28 +9667,28 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8456 09,Allocated,BT,10 digit numbers,10/04/1997
 8456 10,Allocated,BT,10 digit numbers,24/02/1998
 8456 11,Allocated,BT,10 digit numbers,25/07/2001
-8456 12,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8456 12,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8456 13,Allocated,IDT Global Limited,10 digit numbers,30/08/2001
 8456 14,Allocated,Alnitak GmbH,10 digit numbers,25/02/2015
 8456 15,Allocated,Babble Cloud (SUI) Limited,10 digit numbers,26/10/2004
 8456 17,Allocated,Digital Space Group Limited,10 digit numbers,12/04/2016
-8456 18,Allocated,TalkTalk Communications Limited,10 digit numbers,06/09/2006
+8456 18,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8456 19,Allocated,Core Telecom Limited,10 digit numbers,03/05/2012
-8456 20,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8456 20,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8456 21,Allocated,Datazero Ltd,10 digit numbers,19/10/2010
 8456 22,Allocated,Digitech Solutions Global Limited,10 digit numbers,28/06/2012
 8456 24,Allocated,MANX TELECOM TRADING LIMITED,10 digit numbers,08/02/2017
 8456 25,Allocated,TTNC Limited,10 digit numbers,03/10/2013
 8456 26,Allocated,Premier Voicemail Ltd,10 digit numbers,06/09/2002
-8456 30,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8456 31,Allocated,TalkTalk Communications Limited,10 digit numbers,07/10/2005
-8456 32,Allocated,TalkTalk Communications Limited,10 digit numbers,07/10/2005
+8456 30,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8456 31,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8456 32,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8456 34,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8456 35,Allocated,Visional Media Limited,10 digit numbers,29/10/2024
 8456 36,Allocated,Caladan Communications Limited,10 digit numbers,15/04/2005
-8456 37,Allocated,TalkTalk Communications Limited,10 digit numbers,07/03/2007
+8456 37,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8456 38,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
-8456 39,Allocated,TalkTalk Communications Limited,10 digit numbers,20/12/2006
+8456 39,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8456 40,Allocated,BT,10 digit numbers,19/04/1999
 8456 41,Allocated,BT,10 digit numbers,13/02/2001
 8456 42,Allocated,TTNC Limited,10 digit numbers,03/10/2013
@@ -9703,20 +9702,20 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8456 52,Allocated,Invade International Ltd,10 digit numbers,13/01/2016
 8456 53,Allocated,Commi Holdings Limited,10 digit numbers,16/11/2016
 8456 54,Allocated,Voice Simplified Limited,10 digit numbers,25/06/2013
-8456 55,Allocated,TalkTalk Communications Limited,10 digit numbers,30/05/2007
+8456 55,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8456 56,Allocated,BT,10 digit numbers,28/04/1999
-8456 58,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8456 59,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8456 60,Allocated,TalkTalk Communications Limited,10 digit numbers,25/03/2014
-8456 61,Allocated,TalkTalk Communications Limited,10 digit numbers,25/03/2014
-8456 62,Allocated,TalkTalk Communications Limited,10 digit numbers,25/03/2014
-8456 63,Allocated,TalkTalk Communications Limited,10 digit numbers,25/03/2014
-8456 64,Allocated,TalkTalk Communications Limited,10 digit numbers,25/03/2014
-8456 65,Allocated,TalkTalk Communications Limited,10 digit numbers,25/03/2014
-8456 66,Allocated,TalkTalk Communications Limited,10 digit numbers,25/03/2014
-8456 67,Allocated,TalkTalk Communications Limited,10 digit numbers,25/03/2014
-8456 68,Allocated,TalkTalk Communications Limited,10 digit numbers,25/03/2014
-8456 69,Allocated,TalkTalk Communications Limited,10 digit numbers,25/03/2014
+8456 58,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8456 59,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8456 60,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8456 61,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8456 62,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8456 63,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8456 64,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8456 65,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8456 66,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8456 67,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8456 68,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8456 69,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8456 70,Allocated,Networks Direct Limited,10 digit numbers,01/07/2002
 8456 71,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8456 72,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
@@ -9728,19 +9727,19 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8456 78,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8456 80,Allocated,Vodafone Ltd (C&W),10 digit numbers,18/06/2013
 8456 82,Quarantined,,10 digit numbers,
-8456 83,Allocated,TalkTalk Communications Limited,10 digit numbers,19/04/2007
+8456 83,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8456 84,Allocated,Timico Partner Services Limited,10 digit numbers,02/04/2003
 8456 85,Allocated,Six Degrees Technology Group Limited,10 digit numbers,08/04/2020
 8456 86,Allocated,Digital Mail Limited,10 digit numbers,14/08/2003
 8456 87,Allocated,A2B Telecom Limited,10 digit numbers,19/10/2011
-8456 88,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8456 88,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8456 89,Allocated,Telecoms World Direct Limited,10 digit numbers,22/11/2006
 8456 90,Allocated,Six Degrees Technology Group Limited,10 digit numbers,08/04/2020
 8456 91,Allocated,Alnitak GmbH,10 digit numbers,25/02/2015
 8456 92,Allocated,Dial 9 Communications Limited,10 digit numbers,17/05/2016
-8456 93,Allocated,TalkTalk Communications Limited,10 digit numbers,20/10/2006
+8456 93,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8456 94,Allocated,Swiftnet Limited,10 digit numbers,11/08/2015
-8456 95,Allocated,TalkTalk Communications Limited,10 digit numbers,14/10/2013
+8456 95,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8456 97,Quarantined,,10 digit numbers,
 8456 98,Allocated,DRD Communications Limited,10 digit numbers,28/09/2023
 8456 99,Allocated,DRD Communications Limited,10 digit numbers,28/09/2023
@@ -9844,19 +9843,19 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8457 97,Allocated(Closed Range),BT,10 digit numbers,16/06/1997
 8457 99,Allocated(Closed Range),BT,10 digit numbers,16/06/1997
 8458 00,Allocated,JT (Jersey) Limited,10 digit numbers,23/05/1997
-8458 03,Allocated,TalkTalk Communications Limited,10 digit numbers,11/01/2006
+8458 03,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8458 05,Allocated,Magrathea Telecommunications Limited,10 digit numbers,14/01/2009
-8458 06,Allocated,TalkTalk Communications Limited,10 digit numbers,20/12/2006
+8458 06,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8458 07,Allocated,24 Seven Communications Limited,10 digit numbers,17/03/2008
-8458 09,Allocated,TalkTalk Communications Limited,10 digit numbers,06/09/2006
+8458 09,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8458 10,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
-8458 11,Allocated,Syntec Limited,10 digit numbers,12/08/2003
+8458 11,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8458 12,Allocated,Admiral Telecom Limited,10 digit numbers,07/08/2006
 8458 13,Allocated,Alnitak GmbH,10 digit numbers,25/02/2015
-8458 15,Allocated,TalkTalk Communications Limited,10 digit numbers,11/01/2006
+8458 15,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8458 16,Allocated,Callmonitor Limited,10 digit numbers,27/09/2004
 8458 17,Allocated,Sentiro Limited,10 digit numbers,21/11/2005
-8458 18,Allocated,TalkTalk Communications Limited,10 digit numbers,07/11/2013
+8458 18,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8458 19,Allocated,Atlantic Communications Corp Ltd,10 digit numbers,18/11/2013
 8458 20,Allocated,Alphatalk Limited,10 digit numbers,30/01/2014
 8458 21,Allocated,Alphatalk Limited,10 digit numbers,30/01/2014
@@ -9869,14 +9868,14 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8458 28,Allocated,Alphatalk Limited,10 digit numbers,30/01/2014
 8458 29,Allocated,Alphatalk Limited,10 digit numbers,30/01/2014
 8458 30,Allocated,Club Communications Ltd,10 digit numbers,01/07/2000
-8458 32,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8458 32,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8458 33,Allocated,Nexus Telecommunications Limited,10 digit numbers,21/07/2004
 8458 34,Allocated,Voxbone SA,10 digit numbers,15/01/2009
 8458 35,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8458 36,Allocated,Square 1 Communications Limited,10 digit numbers,02/09/2014
 8458 37,Allocated,Aloha Telecommunications Ltd,10 digit numbers,10/08/2015
 8458 38,Allocated,Nexus Telecommunications Limited,10 digit numbers,21/07/2004
-8458 39,Allocated,TalkTalk Communications Limited,10 digit numbers,07/03/2007
+8458 39,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8458 40,Allocated,Virgin Media Limited,10 digit numbers,23/05/2002
 8458 41,Allocated,Virgin Media Limited,10 digit numbers,23/05/2002
 8458 42,Allocated,Virgin Media Limited,10 digit numbers,23/05/2002
@@ -9900,7 +9899,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8458 60,Allocated,Flextel Limited,10 digit numbers,28/09/2004
 8458 61,Allocated,Sound Advertising Ltd,10 digit numbers,30/10/2007
 8458 62,Allocated,AQL Wholesale Ltd,10 digit numbers,20/10/2004
-8458 63,Allocated,TalkTalk Communications Limited,10 digit numbers,24/10/2006
+8458 63,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8458 64,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,20/07/2006
 8458 65,Allocated,Andrews & Arnold (Numbers) Ltd,10 digit numbers,27/03/2009
 8458 67,Allocated,Magrathea Telecommunications Limited,10 digit numbers,23/05/2006
@@ -10040,7 +10039,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8700 08,Allocated,Adviqo UK Limited,10 digit numbers,12/06/2012
 8700 09,Allocated,Telefonica UK Limited,10 digit numbers,08/11/2010
 8700 10,Allocated,Vodafone Ltd (C&W),10 digit numbers,16/09/2013
-8700 11,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8700 11,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8700 12,Allocated,Virgin Media Limited,10 digit numbers,11/08/1997
 8700 13,Allocated,Virgin Media Limited,10 digit numbers,06/10/1997
 8700 15,Allocated,Virgin Media Limited,10 digit numbers,06/10/1999
@@ -10050,26 +10049,26 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8700 21,Allocated,Digitech Solutions Global Limited,10 digit numbers,28/06/2012
 8700 23,Allocated,Adviqo UK Limited,10 digit numbers,12/06/2012
 8700 24,Allocated,Vodafone Ltd (C&W),10 digit numbers,16/09/2013
-8700 25,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8700 25,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8700 26,Allocated,Orange Business Holdings UK Limited,10 digit numbers,26/02/2013
-8700 27,Allocated,Syntec Limited,10 digit numbers,02/11/1999
+8700 27,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8700 28,Allocated,KDDI Europe Ltd,10 digit numbers,06/08/1999
-8700 29,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8700 29,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8700 31,Allocated,Voicetec Systems Ltd,10 digit numbers,27/01/2003
-8700 32,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8700 32,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8700 33,Allocated,Six Degrees Technology Group Limited,10 digit numbers,08/04/2020
 8700 34,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,24/06/2002
-8700 35,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8700 35,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8700 36,Allocated,New Call Telecom Limited,10 digit numbers,18/11/2014
-8700 37,Allocated,Twelve Telecom Limited,10 digit numbers,21/05/2013
-8700 38,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8700 37,Quarantined,,10 digit numbers,
+8700 38,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8700 39,Allocated,8x8 UK Limited,10 digit numbers,19/02/2010
 8700 40,Allocated,Virgin Media Limited,10 digit numbers,04/11/1997
 8700 41,Allocated,Swiftnet Limited,10 digit numbers,31/08/1999
 8700 42,Allocated,Telecoms World Limited,10 digit numbers,20/03/2002
 8700 43,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
 8700 44,Allocated,Admiral Telecom Limited,10 digit numbers,31/07/2006
-8700 45,Allocated,Twelve Telecom Limited,10 digit numbers,22/02/2017
+8700 45,Quarantined,,10 digit numbers,
 8700 46,Allocated,Dynamic Mobile Billing Limited,10 digit numbers,28/01/2000
 8700 47,Allocated,Citrus Telecommunications Ltd,10 digit numbers,30/06/2006
 8700 48,Allocated,Verizon UK Limited,10 digit numbers,31/08/2001
@@ -10089,7 +10088,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8700 63,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8700 64,Allocated,TelXL Limited,10 digit numbers,19/02/2008
 8700 65,Allocated,Content Guru Limited,10 digit numbers,02/11/2007
-8700 66,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8700 66,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8700 67,Allocated,TelXL Limited,10 digit numbers,07/02/2002
 8700 68,Allocated,Magrathea Telecommunications Limited,10 digit numbers,28/12/2001
 8700 69,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
@@ -10110,7 +10109,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8700 84,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8700 85,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8700 86,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
-8700 87,Allocated,TalkTalk Communications Limited,10 digit numbers,30/05/2007
+8700 87,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8700 88,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
 8700 89,Allocated,Alnitak GmbH,10 digit numbers,25/02/2015
 8700 90,Allocated,BT,10 digit numbers,01/07/1998
@@ -10131,8 +10130,8 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8701 08,Allocated,Digital Space Group Limited,10 digit numbers,24/12/2015
 8701 09,Allocated,Digital Space Group Limited,10 digit numbers,24/12/2015
 8701 10,Allocated,Vodafone Ltd (C&W),10 digit numbers,16/09/2013
-8701 11,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
-8701 12,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8701 11,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8701 12,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8701 14,Allocated,Vodafone Ltd (C&W),10 digit numbers,16/09/2013
 8701 16,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8701 18,Allocated,Pulsant (Scotland) Limited,10 digit numbers,20/02/2009
@@ -10192,7 +10191,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8701 75,Allocated,Telecom2 Limited,10 digit numbers,29/07/2009
 8701 76,Allocated,DRD Communications Limited,10 digit numbers,07/09/2004
 8701 78,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
-8701 79,Allocated,TalkTalk Communications Limited,10 digit numbers,27/09/2011
+8701 79,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8701 80,Allocated,24 Seven Communications Limited,10 digit numbers,26/10/2015
 8701 82,Allocated,Magrathea Telecommunications Limited,10 digit numbers,28/03/2012
 8701 83,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,29/05/2013
@@ -10229,7 +10228,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8702 17,Allocated,Telecom 10 Ltd,10 digit numbers,03/03/2016
 8702 18,Allocated,Core Telecom Limited,10 digit numbers,01/03/2006
 8702 19,Allocated,SpeakUp BV,10 digit numbers,12/04/2012
-8702 20,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8702 20,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8702 22,Allocated,Colt Technology Services,10 digit numbers,19/08/2015
 8702 24,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,13/02/2002
 8702 25,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
@@ -10237,7 +10236,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8702 28,Allocated,Phone Buddy Limited,10 digit numbers,15/07/2003
 8702 30,Allocated,Redcentric Solutions Limited,10 digit numbers,25/05/2016
 8702 31,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
-8702 32,Allocated,TalkTalk Communications Limited,10 digit numbers,14/10/2013
+8702 32,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8702 33,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8702 34,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
 8702 35,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
@@ -10350,7 +10349,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8703 62,Allocated,24 Seven Communications Limited,10 digit numbers,16/10/2015
 8703 63,Allocated,InTouch Communication Services Limited,10 digit numbers,13/05/2003
 8703 64,Allocated,Fuse 2 Communications Ltd,10 digit numbers,22/01/2024
-8703 65,Allocated,TalkTalk Communications Limited,10 digit numbers,19/01/2004
+8703 65,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8703 66,Allocated,Vodafone Ltd (C&W),10 digit numbers,16/09/2013
 8703 68,Allocated,TTNC Limited,10 digit numbers,03/10/2013
 8703 69,Allocated,TTNC Limited,10 digit numbers,03/10/2013
@@ -10366,7 +10365,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8703 86,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8703 87,Allocated,Barritel Limited,10 digit numbers,01/03/2006
 8703 88,Allocated,SYNTURA GROUP LIMITED,10 digit numbers,26/04/2004
-8703 89,Allocated,TalkTalk Communications Limited,10 digit numbers,12/09/2006
+8703 89,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8703 90,Allocated,Virgin Media Limited,10 digit numbers,13/03/2000
 8703 92,Allocated,Magrathea Telecommunications Limited,10 digit numbers,01/09/2011
 8703 93,Allocated,Virgin Media Limited,10 digit numbers,13/03/2000
@@ -10395,27 +10394,26 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8704 17,Allocated,Vodafone Ltd (C&W),10 digit numbers,16/09/2013
 8704 18,Allocated,Vodafone Ltd (C&W),10 digit numbers,16/09/2013
 8704 19,Allocated,Vodafone Ltd (C&W),10 digit numbers,16/09/2013
-8704 20,Allocated,TalkTalk Communications Limited,10 digit numbers,15/10/2013
-8704 21,Allocated,TalkTalk Communications Limited,10 digit numbers,15/10/2013
-8704 22,Allocated,TalkTalk Communications Limited,10 digit numbers,15/10/2013
-8704 23,Allocated,TalkTalk Communications Limited,10 digit numbers,15/10/2013
-8704 24,Allocated,TalkTalk Communications Limited,10 digit numbers,15/10/2013
-8704 25,Allocated,TalkTalk Communications Limited,10 digit numbers,15/10/2013
-8704 26,Allocated,TalkTalk Communications Limited,10 digit numbers,15/10/2013
-8704 27,Allocated,TalkTalk Communications Limited,10 digit numbers,15/10/2013
-8704 28,Allocated,TalkTalk Communications Limited,10 digit numbers,15/10/2013
-8704 29,Allocated,TalkTalk Communications Limited,10 digit numbers,15/10/2013
+8704 20,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8704 21,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8704 22,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8704 23,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8704 24,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8704 25,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8704 26,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8704 27,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8704 28,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8704 29,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8704 30,Allocated,Nexus Telecommunications Limited,10 digit numbers,05/04/2005
 8704 32,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
-8704 33,Quarantined,,10 digit numbers,
 8704 35,Allocated,Resilient Limited,10 digit numbers,01/06/2006
 8704 36,Allocated,Suretec Systems Ltd,10 digit numbers,02/06/2010
 8704 38,Allocated,Vodafone Ltd (C&W),10 digit numbers,16/09/2013
 8704 40,Allocated,24 Seven Communications Limited,10 digit numbers,20/10/2010
 8704 41,Allocated,DRD Communications Limited,10 digit numbers,05/10/2023
-8704 42,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
-8704 43,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
-8704 44,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8704 42,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8704 43,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8704 44,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8704 45,Allocated,Invade International Ltd,10 digit numbers,13/01/2016
 8704 46,Allocated,Digital Mail Limited,10 digit numbers,14/08/2003
 8704 47,Quarantined,,10 digit numbers,
@@ -10429,9 +10427,9 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8704 55,Allocated(Closed Range),Vodafone Limited,10 digit numbers,18/08/1998
 8704 56,Allocated(Closed Range),Vodafone Limited,10 digit numbers,18/08/1998
 8704 57,Allocated(Closed Range),Vodafone Limited,10 digit numbers,18/08/1998
-8704 58,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8704 58,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8704 59,Allocated(Closed Range),Vodafone Limited,10 digit numbers,18/08/1998
-8704 60,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8704 60,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8704 63,Quarantined,,10 digit numbers,
 8704 64,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8704 65,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,25/03/2014
@@ -10447,7 +10445,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8704 77,Allocated,GCI Network Solutions Limited,10 digit numbers,26/02/2024
 8704 78,Allocated,Magrathea Telecommunications Limited,10 digit numbers,17/06/2004
 8704 79,Allocated,Magrathea Telecommunications Limited,10 digit numbers,25/11/2005
-8704 81,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8704 81,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8704 82,Allocated,A2B Telecom Limited,10 digit numbers,19/10/2011
 8704 84,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8704 85,Allocated,PlusNet PLC,10 digit numbers,21/09/2005
@@ -10631,8 +10629,8 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8707 10,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8707 11,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8707 12,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
-8707 13,Allocated,TalkTalk Communications Limited,10 digit numbers,09/01/2006
-8707 14,Allocated,TalkTalk Communications Limited,10 digit numbers,10/03/2006
+8707 13,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8707 14,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8707 16,Allocated,TelXL Limited,10 digit numbers,29/06/2006
 8707 18,Allocated,TelXL Limited,10 digit numbers,09/05/2024
 8707 20,Allocated,Daisy Communications Ltd,10 digit numbers,17/12/2010
@@ -10655,16 +10653,16 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8707 37,Allocated,Colt Technology Services,10 digit numbers,21/10/1997
 8707 38,Allocated,Colt Technology Services,10 digit numbers,21/10/1997
 8707 39,Allocated,Colt Technology Services,10 digit numbers,21/10/1997
-8707 40,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8707 41,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8707 42,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8707 43,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8707 44,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8707 45,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8707 46,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8707 47,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8707 48,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8707 49,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8707 40,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8707 41,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8707 42,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8707 43,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8707 44,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8707 45,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8707 46,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8707 47,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8707 48,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8707 49,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8707 50,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8707 51,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8707 52,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
@@ -10696,11 +10694,11 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8707 83,Allocated,ETC Telecom Limited,10 digit numbers,31/08/2007
 8707 84,Allocated,C2C Limited,10 digit numbers,07/10/2003
 8707 85,Allocated,Lumen Technologies UK Limited,10 digit numbers,09/07/1999
-8707 87,Allocated,TalkTalk Communications Limited,10 digit numbers,15/10/2013
+8707 87,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8707 88,Allocated,Visional Media Limited,10 digit numbers,29/10/2024
 8707 89,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8707 90,Allocated,Plus Telecom Limited,10 digit numbers,18/01/2006
-8707 94,Allocated,TalkTalk Communications Limited,10 digit numbers,14/10/2013
+8707 94,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8707 95,Allocated,GTT-EMEA LTD,10 digit numbers,14/10/2021
 8707 97,Allocated,EE Limited (Orange),10 digit numbers,17/07/1997
 8707 99,Allocated,Connect Telecom UK Limited,10 digit numbers,27/07/2001
@@ -10712,7 +10710,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8708 07,Allocated,Mintaka Limited,10 digit numbers,05/03/2010
 8708 08,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
 8708 10,Allocated,Networks Direct Limited,10 digit numbers,01/07/2002
-8708 11,Allocated,Syntec Limited,10 digit numbers,12/08/2003
+8708 11,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8708 12,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8708 13,Allocated,Alnitak GmbH,10 digit numbers,25/02/2015
 8708 14,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
@@ -10723,7 +10721,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8708 20,Allocated,Voxbone SA,10 digit numbers,28/12/2007
 8708 21,Allocated,Served Up Limited,10 digit numbers,03/06/2008
 8708 23,Allocated,Telecoms World Direct Limited,10 digit numbers,22/11/2006
-8708 24,Allocated,Twelve Telecom Limited,10 digit numbers,15/03/2016
+8708 24,Quarantined,,10 digit numbers,
 8708 25,Allocated,Barritel Limited,10 digit numbers,01/03/2006
 8708 26,Allocated,CFL Communications Ltd,10 digit numbers,28/03/2006
 8708 28,Allocated,Redwood Technologies Ltd,10 digit numbers,15/11/2018
@@ -10774,7 +10772,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8708 77,Allocated,Visionate Ltd,10 digit numbers,14/10/1999
 8708 79,Allocated,Flextel Limited,10 digit numbers,06/04/2001
 8708 80,Allocated,Vodafone Ltd (C&W),10 digit numbers,16/09/2013
-8708 81,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8708 81,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8708 82,Allocated,Westend Telecoms Ltd,10 digit numbers,22/12/2015
 8708 83,Allocated,Westend Telecoms Ltd,10 digit numbers,22/12/2015
 8708 87,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
@@ -10830,12 +10828,12 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8709 41,Allocated,Swiftnet Limited,10 digit numbers,30/01/2007
 8709 42,Allocated,Call Stream Limited,10 digit numbers,22/08/2005
 8709 43,Allocated,City Numbers Ltd,10 digit numbers,03/05/2011
-8709 44,Allocated,TalkTalk Communications Limited,10 digit numbers,07/11/2013
+8709 44,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8709 45,Allocated,TAP GATEWAY LTD,10 digit numbers,02/07/2020
 8709 47,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8709 48,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
 8709 49,Allocated,Flextel Limited,10 digit numbers,10/08/2004
-8709 50,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8709 50,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8709 51,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8709 53,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8709 56,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
@@ -10850,25 +10848,25 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8709 69,Allocated,Phone Buddy Limited,10 digit numbers,27/09/2004
 8709 70,Allocated,Atlas Interactive Group Limited,10 digit numbers,12/10/1999
 8709 74,Allocated,Magrathea Telecommunications Limited,10 digit numbers,23/05/2006
-8709 75,Allocated,TalkTalk Communications Limited,10 digit numbers,15/05/2006
+8709 75,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8709 77,Allocated,Invade International Ltd,10 digit numbers,13/01/2016
 8709 78,Allocated,Barritel Limited,10 digit numbers,01/03/2006
 8709 79,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,26/10/2012
-8709 80,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8709 81,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8709 82,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8709 83,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8709 84,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8709 85,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8709 86,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8709 87,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8709 88,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8709 89,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8709 90,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
-8709 91,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8709 92,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8709 93,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8709 94,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8709 80,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8709 81,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8709 82,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8709 83,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8709 84,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8709 85,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8709 86,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8709 87,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8709 88,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8709 89,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8709 90,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8709 91,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8709 92,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8709 93,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8709 94,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8709 96,Allocated,WAVECREST NETWORKS LIMITED,10 digit numbers,17/12/2019
 8709 97,Allocated,FLR Spectron Ltd,10 digit numbers,13/06/2025
 8709 98,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
@@ -10886,8 +10884,8 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8710 91 1,Allocated,Telecom2 Limited,10 digit numbers,29/07/2009
 8710 91 2,Allocated,Telecom2 Limited,10 digit numbers,29/07/2009
 8710 96 9,Allocated,Atlas Interactive Group Limited,10 digit numbers,09/03/2001
-8710 97 1,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8710 98 1,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8710 97 1,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8710 98 1,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8710 98 8,Allocated,Telecom2 Limited,10 digit numbers,29/07/2009
 8712 00,Allocated,BT,10 digit numbers,16/06/2000
 8712 02,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
@@ -10897,18 +10895,18 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8712 08,Allocated,Six Degrees Technology Group Limited,10 digit numbers,08/10/2020
 8712 09,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8712 10,Allocated,Daisy Communications Ltd,10 digit numbers,17/12/2010
-8712 11,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8712 11,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8712 12,Allocated,Adviqo UK Limited,10 digit numbers,12/06/2012
 8712 14,Allocated,Redcentric Solutions Limited,10 digit numbers,25/05/2016
 8712 17,Allocated,Dynamic Mobile Billing Limited,10 digit numbers,15/08/2007
 8712 18,Allocated,Digital Mail Limited,10 digit numbers,14/08/2003
 8712 20,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
-8712 21,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
-8712 22,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8712 21,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8712 22,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8712 23,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,07/03/2002
 8712 24,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8712 25,Allocated,Virgin Media Limited,10 digit numbers,13/09/2002
-8712 26,Allocated,TalkTalk Communications Limited,10 digit numbers,13/10/2003
+8712 26,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8712 27,Allocated,Digital Space Group Limited,10 digit numbers,24/12/2015
 8712 30,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8712 31,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
@@ -10921,7 +10919,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8712 38,Allocated,CFL Communications Ltd,10 digit numbers,12/06/2015
 8712 39,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8712 40,Allocated,CFL Communications Ltd,10 digit numbers,12/06/2015
-8712 42,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8712 42,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8712 43,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8712 44,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8712 45,Allocated,Flextel Limited,10 digit numbers,28/09/2004
@@ -10933,7 +10931,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8712 51,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8712 52,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,04/07/2016
 8712 53,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
-8712 54,Allocated,TalkTalk Communications Limited,10 digit numbers,10/02/2011
+8712 54,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8712 55,Allocated,IDT Global Limited,10 digit numbers,09/03/2002
 8712 56,Allocated,Vodafone Ltd (C&W),10 digit numbers,07/05/2014
 8712 57,Allocated,Vodafone Ltd (C&W),10 digit numbers,07/05/2014
@@ -10942,7 +10940,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8712 61,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8712 63,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8712 64,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
-8712 65,Allocated,TalkTalk Communications Limited,10 digit numbers,10/01/2006
+8712 65,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8712 66,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8712 68,Allocated,Invoco Ltd,10 digit numbers,30/07/2010
 8712 69,Allocated,Business Broadcast Communications Limited,10 digit numbers,07/07/2016
@@ -10987,7 +10985,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8713 26,Allocated,24 Seven Communications Limited,10 digit numbers,17/03/2008
 8713 27,Allocated,TelXL Limited,10 digit numbers,17/12/2004
 8713 28,Allocated,Relax Telecom Limited,10 digit numbers,09/02/2009
-8713 30,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8713 30,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8713 31,Allocated,IV Response Limited,10 digit numbers,09/03/2002
 8713 32,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,11/05/2002
 8713 33,Allocated,Business Broadcast Communications Limited,10 digit numbers,08/07/2016
@@ -11043,12 +11041,12 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8714 08,Allocated,Magrathea Telecommunications Limited,10 digit numbers,16/03/2002
 8714 09,Allocated,Digitech Solutions Global Limited,10 digit numbers,07/05/2008
 8714 10,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,11/05/2002
-8714 11,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8714 11,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8714 12,Allocated,Swiftnet Limited,10 digit numbers,01/04/2003
 8714 14,Allocated,Jtec UK Limited,10 digit numbers,26/07/2011
 8714 18,Allocated,Networks Direct Limited,10 digit numbers,18/02/2003
 8714 22,Allocated,Simwood eSMS Limited,10 digit numbers,19/07/2006
-8714 23,Allocated,TalkTalk Communications Limited,10 digit numbers,01/08/2005
+8714 23,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8714 24,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
 8714 25,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8714 26,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,22/12/2004
@@ -11083,7 +11081,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8714 71,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8714 72,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
 8714 73,Allocated,Digital Space Group Limited,10 digit numbers,24/12/2015
-8714 74,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8714 74,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8714 75,Allocated,Nationwide Telephone Assistance Ltd,10 digit numbers,02/09/2005
 8714 77,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8714 78,Allocated,Daotec Ltd,10 digit numbers,27/04/2005
@@ -11119,7 +11117,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8715 24,Allocated,24 Seven Communications Limited,10 digit numbers,17/03/2008
 8715 25,Allocated,Alphatalk Limited,10 digit numbers,09/07/2009
 8715 26,Allocated,Core Telecom Limited,10 digit numbers,01/03/2006
-8715 27,Allocated,TalkTalk Communications Limited,10 digit numbers,17/05/2006
+8715 27,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8715 28,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8715 29,Allocated,Telecom2 Limited,10 digit numbers,29/07/2009
 8715 31,Allocated,Dynamic Mobile Billing Limited,10 digit numbers,01/08/2005
@@ -11150,7 +11148,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8715 71,Allocated,Daisy Communications Ltd,10 digit numbers,13/12/2010
 8715 72,Allocated,Jtec UK Limited,10 digit numbers,27/07/2011
 8715 73,Allocated,Dynamic Mobile Billing Limited,10 digit numbers,05/06/2006
-8715 74,Allocated,TalkTalk Communications Limited,10 digit numbers,17/05/2006
+8715 74,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8715 75,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8715 76,Allocated,ICC Networks Ltd,10 digit numbers,13/06/2006
 8715 78,Allocated,24 Seven Communications Limited,10 digit numbers,11/05/2010
@@ -11186,7 +11184,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8716 17,Allocated,TeleWare Group Limited,10 digit numbers,20/02/2013
 8716 20,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8716 21,Allocated,TelXL Limited,10 digit numbers,17/08/2005
-8716 22,Allocated,TalkTalk Communications Limited,10 digit numbers,18/07/2005
+8716 22,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8716 23,Allocated,Core Telecom Limited,10 digit numbers,03/05/2012
 8716 25,Allocated,24 Seven Communications Limited,10 digit numbers,17/03/2008
 8716 26,Allocated,BT,10 digit numbers,23/06/2005
@@ -11198,17 +11196,17 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8716 40,Allocated,Magrathea Telecommunications Limited,10 digit numbers,16/03/2002
 8716 41,Allocated,BT,10 digit numbers,08/02/2005
 8716 42,Allocated,WAVECREST NETWORKS LIMITED,10 digit numbers,17/12/2019
-8716 44,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
-8716 45,Allocated,TalkTalk Communications Limited,10 digit numbers,17/10/2007
+8716 44,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8716 45,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8716 49,Allocated,Core Telecom Limited,10 digit numbers,14/03/2011
 8716 50,Allocated,Dynamic Mobile Billing Limited,10 digit numbers,01/08/2005
 8716 52,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8716 58,Allocated,Digital Space Group Limited,10 digit numbers,27/07/2005
 8716 60,Allocated,Barritel Limited,10 digit numbers,16/10/2002
 8716 62,Allocated,Phone Buddy Limited,10 digit numbers,27/09/2004
-8716 63,Allocated,TalkTalk Communications Limited,10 digit numbers,01/08/2005
+8716 63,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8716 64,Allocated,BT,10 digit numbers,08/02/2005
-8716 66,Allocated,Syntec Limited,10 digit numbers,29/01/2001
+8716 66,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8716 70,Allocated,Reality Network Services Limited,10 digit numbers,26/07/2005
 8716 71,Allocated,Dynamic Mobile Billing Limited,10 digit numbers,01/08/2005
 8716 73,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
@@ -11230,7 +11228,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8716 98,Allocated,Internet of Things Limited,10 digit numbers,14/07/2021
 8716 99,Allocated,Call Stream Limited,10 digit numbers,13/10/2005
 8717 00,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
-8717 02,Allocated,TalkTalk Communications Limited,10 digit numbers,10/03/2006
+8717 02,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8717 03,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,06/05/2005
 8717 04,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,06/05/2005
 8717 05,Allocated,Core Telecom Limited,10 digit numbers,03/05/2012
@@ -11244,31 +11242,31 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8717 14,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8717 15,Allocated,Vodafone Ltd (C&W),10 digit numbers,06/05/2014
 8717 16,Allocated,TelXL Limited,10 digit numbers,26/05/2006
-8717 17,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8717 17,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8717 18,Allocated,Eircom (UK) Limited,10 digit numbers,01/04/2004
 8717 19,Allocated,TelXL Limited,10 digit numbers,08/06/2005
-8717 20,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8717 21,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8717 22,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8717 23,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8717 24,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8717 25,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8717 26,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8717 27,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8717 28,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8717 29,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8717 30,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8717 31,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8717 32,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
-8717 33,Allocated,TalkTalk Communications Limited,10 digit numbers,12/09/2006
-8717 34,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8717 20,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8717 21,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8717 22,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8717 23,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8717 24,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8717 25,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8717 26,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8717 27,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8717 28,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8717 29,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8717 30,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8717 31,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8717 32,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8717 33,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8717 34,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8717 35,Allocated,TelXL Limited,10 digit numbers,08/06/2005
 8717 36,Allocated,TelXL Limited,10 digit numbers,08/06/2005
 8717 37,Allocated,Barritec Limited,10 digit numbers,31/10/2012
 8717 40,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8717 41,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
 8717 43,Allocated,24 Seven Communications Limited,10 digit numbers,16/10/2015
-8717 44,Allocated,TalkTalk Communications Limited,10 digit numbers,10/01/2006
+8717 44,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8717 46,Allocated,Lumen Technologies UK Limited,10 digit numbers,08/03/2006
 8717 47,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8717 48,Allocated,CFL Communications Ltd,10 digit numbers,28/03/2006
@@ -11281,15 +11279,15 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8717 62,Allocated,Lumen Technologies UK Limited,10 digit numbers,08/03/2006
 8717 63,Allocated,Jtec UK Limited,10 digit numbers,27/07/2011
 8717 64,Allocated,CFL Communications Ltd,10 digit numbers,28/03/2006
-8717 66,Allocated,TalkTalk Communications Limited,10 digit numbers,09/01/2006
+8717 66,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8717 67,Allocated,Vodafone Ltd (C&W),10 digit numbers,28/11/2024
 8717 69,Allocated,Calltracks Limited,10 digit numbers,18/02/2014
-8717 70,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8717 70,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8717 71,Allocated,IV Response Limited,10 digit numbers,09/03/2002
 8717 72,Allocated,Connect Telecom UK Limited,10 digit numbers,07/08/2002
 8717 77,Allocated,Adviqo UK Limited,10 digit numbers,12/06/2012
 8717 80,Allocated,WAVECREST NETWORKS LIMITED,10 digit numbers,17/12/2019
-8717 81,Allocated,TalkTalk Communications Limited,10 digit numbers,20/07/2006
+8717 81,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8717 82,Allocated,Redcentric Solutions Limited,10 digit numbers,25/05/2016
 8717 83,Allocated,Media Telecom Ltd,10 digit numbers,23/06/2010
 8717 84,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,26/10/2012
@@ -11330,7 +11328,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8718 37,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024
 8718 39,Allocated,Jtec UK Limited,10 digit numbers,29/07/2011
 8718 40,Allocated,Verizon UK Limited,10 digit numbers,04/05/2006
-8718 41,Allocated,TalkTalk Communications Limited,10 digit numbers,20/12/2006
+8718 41,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8718 42,Allocated,Core Telecom Limited,10 digit numbers,11/12/2006
 8718 43,Allocated,Lumen Technologies UK Limited,10 digit numbers,08/06/2006
 8718 44,Allocated,Media Telecom Ltd,10 digit numbers,23/06/2010
@@ -11340,7 +11338,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8718 50,Allocated,Citrus Telecommunications Ltd,10 digit numbers,30/06/2006
 8718 53,Allocated,Virgin Media Limited,10 digit numbers,18/05/2004
 8718 54,Allocated,Alphatalk Limited,10 digit numbers,31/01/2014
-8718 55,Allocated,Syntec Limited,10 digit numbers,29/01/2001
+8718 55,Allocated,Gamma Telecom Holdings Limited,10 digit numbers,16/11/2026
 8718 56,Allocated,InTouch Communication Services Limited,10 digit numbers,06/07/2004
 8718 59,Allocated,Invade International Ltd,10 digit numbers,13/01/2016
 8718 62,Allocated,Redcentric Solutions Limited,10 digit numbers,25/05/2016
@@ -11349,21 +11347,21 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8718 66,Allocated,Media Telecom Ltd,10 digit numbers,23/06/2010
 8718 67,Allocated,Verizon UK Limited,10 digit numbers,15/08/2006
 8718 70,Allocated,WAVECREST NETWORKS LIMITED,10 digit numbers,17/12/2019
-8718 71,Allocated,TalkTalk Communications Limited,10 digit numbers,29/06/2006
+8718 71,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8718 72,Allocated,Dynamic Mobile Billing Limited,10 digit numbers,05/07/2001
 8718 73,Allocated,GCI Network Solutions Limited,10 digit numbers,19/04/2017
 8718 74,Allocated,Funview Limited,10 digit numbers,07/01/2004
 8718 75,Allocated,Dynamic Mobile Billing Limited,10 digit numbers,07/04/2004
 8718 76,Allocated,Windsor Telecom Limited,10 digit numbers,30/03/2011
 8718 77,Allocated,Premier Voicemail Ltd,10 digit numbers,05/12/2001
-8718 80,Allocated,TalkTalk Communications Limited,10 digit numbers,09/10/2003
+8718 80,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8718 81,Allocated,IV Response Limited,10 digit numbers,09/03/2002
 8718 82,Allocated,GCI Network Solutions Limited,10 digit numbers,20/12/2023
 8718 84,Allocated,WAVECREST NETWORKS LIMITED,10 digit numbers,17/12/2019
 8718 87,Allocated,Microtalk Europe Limited,10 digit numbers,10/03/2016
 8718 89,Allocated,Citrus Telecommunications Ltd,10 digit numbers,11/07/2014
 8718 90,Allocated,Commi Holdings Limited,10 digit numbers,16/11/2016
-8718 94,Allocated,TalkTalk Communications Limited,10 digit numbers,20/12/2006
+8718 94,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8718 95,Allocated,BT,10 digit numbers,27/11/2006
 8718 96,Allocated,Andrews & Arnold Ltd,10 digit numbers,13/10/2006
 8718 97,Allocated,Nodemax Limited,10 digit numbers,16/05/2008
@@ -11393,9 +11391,9 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8719 33,Allocated,Citrus Telecommunications Ltd,10 digit numbers,07/03/2007
 8719 34,Allocated,Nuso Cloud UK Limited,10 digit numbers,12/03/2007
 8719 39,Allocated,Core Telecom Limited,10 digit numbers,11/12/2006
-8719 40,Allocated,TalkTalk Communications Limited,10 digit numbers,20/12/2006
+8719 40,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8719 41,Allocated,Daisy Communications Ltd,10 digit numbers,13/12/2010
-8719 42,Allocated,TalkTalk Communications Limited,10 digit numbers,20/12/2006
+8719 42,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8719 43,Allocated,BT,10 digit numbers,27/11/2006
 8719 44,Allocated,24 Seven Communications Limited,10 digit numbers,17/03/2008
 8719 45,Allocated,Colt Technology Services,10 digit numbers,11/09/2006
@@ -11485,13 +11483,13 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8720 75,Allocated,ETC Telecom Limited,10 digit numbers,03/09/2007
 8720 76,Allocated,ETC Telecom Limited,10 digit numbers,03/09/2007
 8720 77,Allocated,ETC Telecom Limited,10 digit numbers,03/09/2007
-8720 79,Allocated,TalkTalk Communications Limited,10 digit numbers,24/10/2007
-8720 81,Allocated,TalkTalk Communications Limited,10 digit numbers,16/10/2007
+8720 79,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8720 81,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8720 82,Allocated,Connect Telecom UK Limited,10 digit numbers,16/10/2007
 8720 83,Allocated,WAVECREST NETWORKS LIMITED,10 digit numbers,17/12/2019
-8720 84,Allocated,TalkTalk Communications Limited,10 digit numbers,24/10/2007
+8720 84,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8720 85,Allocated,Net-Work Internet Ltd,10 digit numbers,24/09/2007
-8720 86,Allocated,TalkTalk Communications Limited,10 digit numbers,16/10/2007
+8720 86,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8720 87,Allocated,Voiceflex Limited,10 digit numbers,08/10/2007
 8720 89,Allocated,4D Interactive Ltd,10 digit numbers,17/10/2007
 8720 90,Allocated,(AQ) LIMITED,10 digit numbers,28/09/2012
@@ -11623,17 +11621,17 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8723 01,Allocated,TeleWare Group Limited,10 digit numbers,26/11/2008
 8723 02,Allocated,TeleWare Group Limited,10 digit numbers,26/11/2008
 8723 04,Allocated,TeleWare Group Limited,10 digit numbers,26/11/2008
-8723 06,Allocated,TalkTalk Communications Limited,10 digit numbers,07/11/2013
-8723 07,Allocated,TalkTalk Communications Limited,10 digit numbers,07/11/2013
-8723 08,Allocated,TalkTalk Communications Limited,10 digit numbers,07/11/2013
-8723 09,Allocated,TalkTalk Communications Limited,10 digit numbers,07/11/2013
+8723 06,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8723 07,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8723 08,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8723 09,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8723 31,Allocated,Telappliant Limited,10 digit numbers,02/04/2009
 8723 41,Allocated,Business Broadcast Communications Limited,10 digit numbers,19/10/2009
 8723 42,Allocated,Magrathea Telecommunications Limited,10 digit numbers,20/08/2009
 8723 43,Allocated,London Central Communications Ltd,10 digit numbers,12/08/2009
 8723 45,Allocated,4D Interactive Ltd,10 digit numbers,03/06/2009
 8723 51,Allocated,Colt Technology Services,10 digit numbers,22/06/2009
-8723 52,Allocated,Faxtastic Limited,10 digit numbers,17/10/2011
+8723 52,Quarantined,,10 digit numbers,
 8723 53,Allocated,Colt Technology Services,10 digit numbers,22/06/2009
 8723 54,Allocated,Colt Technology Services,10 digit numbers,22/06/2009
 8723 56,Allocated,Colt Technology Services,10 digit numbers,22/06/2009
@@ -11658,7 +11656,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8723 85,Allocated,X-on Health Limited,10 digit numbers,19/11/2009
 8723 86,Allocated,X-on Health Limited,10 digit numbers,19/11/2009
 8723 87,Allocated,X-on Health Limited,10 digit numbers,19/11/2009
-8723 88,Allocated,TalkTalk Communications Limited,10 digit numbers,01/05/2014
+8723 88,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8723 89,Allocated,X-on Health Limited,10 digit numbers,19/11/2009
 8723 90,Allocated,X-on Health Limited,10 digit numbers,19/11/2009
 8723 91,Allocated,X-on Health Limited,10 digit numbers,19/11/2009
@@ -11808,20 +11806,20 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8726 32,Allocated,Numbers Telecom Limited,10 digit numbers,01/02/2016
 8726 34,Allocated,Flextel Limited,10 digit numbers,22/01/2013
 8726 37,Allocated,Voice Simplified Limited,10 digit numbers,25/06/2013
-8726 41,Allocated,Twelve Telecom Limited,10 digit numbers,21/05/2013
+8726 41,Quarantined,,10 digit numbers,
 8726 42,Allocated,OVH Limited,10 digit numbers,14/03/2013
 8726 43,Quarantined,,10 digit numbers,
 8726 45,Allocated,Simple Call Limited,10 digit numbers,12/05/2022
 8726 46,Allocated,Numbers Telecom Limited,10 digit numbers,01/02/2016
 8726 48,Allocated,Numbers Telecom Limited,10 digit numbers,01/02/2016
-8726 49,Allocated,Twelve Telecom Limited,10 digit numbers,21/05/2013
+8726 49,Quarantined,,10 digit numbers,
 8726 50,Allocated,Numbers Telecom Limited,10 digit numbers,01/02/2016
 8726 51,Quarantined,,10 digit numbers,
-8726 52,Allocated,Twelve Telecom Limited,10 digit numbers,21/05/2013
+8726 52,Quarantined,,10 digit numbers,
 8726 53,Quarantined,,10 digit numbers,
 8726 54,Allocated,Third Party Formations Limited,10 digit numbers,16/07/2012
 8726 57,Allocated,Numbers Telecom Limited,10 digit numbers,01/02/2016
-8726 58,Allocated,Twelve Telecom Limited,10 digit numbers,21/05/2013
+8726 58,Quarantined,,10 digit numbers,
 8726 59,Quarantined,,10 digit numbers,
 8726 62,Allocated,Telecom2 Limited,10 digit numbers,07/06/2012
 8726 63,Allocated,Zestel Limited,10 digit numbers,19/02/2013
@@ -11829,7 +11827,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8726 67,Allocated,Zestel Limited,10 digit numbers,19/02/2013
 8726 69,Allocated,Zestel Limited,10 digit numbers,19/02/2013
 8726 80,Allocated,Cloudcall Limited,10 digit numbers,24/04/2012
-8726 81,Allocated,Twelve Telecom Limited,10 digit numbers,21/05/2013
+8726 81,Quarantined,,10 digit numbers,
 8726 82,Allocated,Jtec UK Limited,10 digit numbers,06/03/2013
 8726 83,Allocated,Liquid 11 Limited,10 digit numbers,20/03/2013
 8726 84,Allocated,Numbers Telecom Limited,10 digit numbers,01/02/2016
@@ -11851,7 +11849,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8727 11,Allocated,Mi Telecom Limited,10 digit numbers,15/04/2014
 8727 12,Allocated,Alnitak GmbH,10 digit numbers,25/02/2015
 8727 17,Allocated,Swiftnet Limited,10 digit numbers,23/04/2015
-8727 18,Allocated,TalkTalk Communications Limited,10 digit numbers,16/06/2015
+8727 18,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8727 21,Allocated,Vodafone Ltd (C&W),10 digit numbers,12/08/2015
 8727 22,Allocated,Mi Telecom Limited,10 digit numbers,15/04/2014
 8727 23,Allocated,Vodafone Ltd (C&W),10 digit numbers,12/08/2015
@@ -11869,14 +11867,14 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8727 50,Allocated,Nuso Cloud UK Limited,10 digit numbers,27/05/2014
 8727 51,Allocated,Internet of Things Limited,10 digit numbers,14/07/2021
 8727 52,Allocated,Square 1 Communications Limited,10 digit numbers,02/09/2014
-8727 54,Allocated,TalkTalk Communications Limited,10 digit numbers,24/06/2016
+8727 54,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8727 56,Allocated,Supported Business Limited,10 digit numbers,21/06/2016
 8727 57,Allocated,Redwood Technologies Ltd,10 digit numbers,15/11/2018
 8727 58,Allocated,Alnitak GmbH,10 digit numbers,25/02/2015
 8727 59,Allocated,Supported Business Limited,10 digit numbers,21/06/2016
 8727 60,Allocated,Telemix Limited,10 digit numbers,26/02/2015
 8727 61,Allocated,Alnitak GmbH,10 digit numbers,25/02/2015
-8727 63,Allocated,TalkTalk Communications Limited,10 digit numbers,24/06/2016
+8727 63,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8727 66,Allocated,Mi Telecom Limited,10 digit numbers,15/04/2014
 8727 72,Allocated,Redwood Technologies Ltd,10 digit numbers,15/11/2018
 8727 73,Allocated,Mi Telecom Limited,10 digit numbers,19/05/2015
@@ -12008,7 +12006,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8979 17,Allocated,VoiceHost Limited,10 digit numbers,20/11/2018
 8979 18,Allocated,Content Guru Limited,10 digit numbers,16/07/2019
 8979 19,Allocated,Colt Technology Services,10 digit numbers,19/10/2020
-8979 20,Allocated,TalkTalk Communications Limited,10 digit numbers,14/01/2019
+8979 20,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8979 21,Free,,10 digit numbers,
 8979 22,Allocated,Redwood Technologies Ltd,10 digit numbers,10/05/2019
 8979 23,Free,,10 digit numbers,
@@ -12129,14 +12127,14 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 8999 14,Allocated,Hutchison 3G UK Ltd,10 digit numbers,18/03/2002
 8999 15,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8999 16,Allocated,Eircom (UK) Limited,10 digit numbers,17/04/2003
-8999 17,Allocated,TalkTalk Communications Limited,10 digit numbers,24/01/2018
+8999 17,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 8999 18,Allocated,GCI Network Solutions Limited,10 digit numbers,22/12/2023
 8999 19,Allocated,Tiscali UK Limited,10 digit numbers,28/06/2005
 8999 2,Allocated,Colt Technology Services,10 digit numbers,06/08/1999
 8999 3,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
 8999 4,Allocated,Vodafone Ltd (C&W),10 digit numbers,13/09/2013
-8999 50,Allocated,TalkTalk Communications Limited,10 digit numbers,29/09/2008
-8999 51,Allocated,Virtual Talk Limited,10 digit numbers,23/04/2014
+8999 50,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
+8999 51,Quarantined,,10 digit numbers,
 8999 52,Allocated,Stour Marine Limited,10 digit numbers,16/01/2009
 8999 53,Allocated,Wordwatch Limited,10 digit numbers,19/01/2009
 8999 54,Allocated,Vodafone Ltd (C&W),10 digit numbers,01/11/2024

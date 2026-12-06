@@ -127,6 +127,8 @@
 <root>
 <inputdata>
 <npa>671</npa>
+<pastdays>0</pastdays>
+<nextdays>0</nextdays>
 </inputdata>
 <prefixdata>
 <npa>671</npa>
@@ -1974,7 +1976,7 @@
 <rc-h>26640</rc-h>
 <rc-lat></rc-lat>
 <rc-lon></rc-lon>
-<effdate></effdate>
+<effdate>2025-10-30</effdate>
 <discdate></discdate>
 <udate>2026-07-16 02:21:55</udate>
 </prefixdata>
@@ -1999,7 +2001,7 @@
 <rc-h>26640</rc-h>
 <rc-lat></rc-lat>
 <rc-lon></rc-lon>
-<effdate></effdate>
+<effdate>2024-10-05</effdate>
 <discdate></discdate>
 <udate>2025-01-26 04:13:19</udate>
 </prefixdata>
@@ -2399,7 +2401,7 @@
 <rc-h>26640</rc-h>
 <rc-lat></rc-lat>
 <rc-lon></rc-lon>
-<effdate></effdate>
+<effdate>2026-01-25</effdate>
 <discdate></discdate>
 <udate>2026-07-16 02:21:55</udate>
 </prefixdata>
@@ -2424,7 +2426,7 @@
 <rc-h>26640</rc-h>
 <rc-lat></rc-lat>
 <rc-lon></rc-lon>
-<effdate></effdate>
+<effdate>2026-02-06</effdate>
 <discdate></discdate>
 <udate>2026-07-16 02:21:55</udate>
 </prefixdata>
@@ -2499,7 +2501,7 @@
 <rc-h>26640</rc-h>
 <rc-lat></rc-lat>
 <rc-lon></rc-lon>
-<effdate></effdate>
+<effdate>2026-02-06</effdate>
 <discdate></discdate>
 <udate>2026-07-16 02:21:55</udate>
 </prefixdata>

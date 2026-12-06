@@ -127,6 +127,8 @@
 <root>
 <inputdata>
 <npa>340</npa>
+<pastdays>0</pastdays>
+<nextdays>0</nextdays>
 </inputdata>
 <prefixdata>
 <npa>340</npa>
@@ -174,7 +176,7 @@
 <rc-h>-2926</rc-h>
 <rc-lat>18.349051</rc-lat>
 <rc-lon>-64.941157</rc-lon>
-<effdate></effdate>
+<effdate>2025-02-08</effdate>
 <discdate></discdate>
 <udate>2025-01-26 04:13:19</udate>
 </prefixdata>
@@ -549,7 +551,7 @@
 <rc-h>-2926</rc-h>
 <rc-lat>18.349051</rc-lat>
 <rc-lon>-64.941157</rc-lon>
-<effdate></effdate>
+<effdate>2025-02-08</effdate>
 <discdate></discdate>
 <udate>2025-01-26 04:13:19</udate>
 </prefixdata>
@@ -824,7 +826,7 @@
 <rc-h>-2926</rc-h>
 <rc-lat>18.349051</rc-lat>
 <rc-lon>-64.941157</rc-lon>
-<effdate></effdate>
+<effdate>2025-02-08</effdate>
 <discdate></discdate>
 <udate>2025-01-26 04:13:19</udate>
 </prefixdata>
@@ -924,7 +926,7 @@
 <rc-h>-2926</rc-h>
 <rc-lat>18.349051</rc-lat>
 <rc-lon>-64.941157</rc-lon>
-<effdate></effdate>
+<effdate>2025-02-09</effdate>
 <discdate></discdate>
 <udate>2025-01-26 04:13:19</udate>
 </prefixdata>
@@ -949,7 +951,7 @@
 <rc-h>-2926</rc-h>
 <rc-lat>18.349051</rc-lat>
 <rc-lon>-64.941157</rc-lon>
-<effdate></effdate>
+<effdate>2025-02-09</effdate>
 <discdate></discdate>
 <udate>2025-01-26 04:13:19</udate>
 </prefixdata>
@@ -999,7 +1001,7 @@
 <rc-h>-2926</rc-h>
 <rc-lat>18.349051</rc-lat>
 <rc-lon>-64.941157</rc-lon>
-<effdate></effdate>
+<effdate>2025-02-09</effdate>
 <discdate></discdate>
 <udate>2025-01-26 04:13:19</udate>
 </prefixdata>
