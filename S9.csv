@@ -1075,7 +1075,7 @@ NMS Number Block: Number Block,Block Status,CP Name,Non Geo Number Length,Alloca
 9017 98,Allocated,Spacetel UK Ltd,10 digit numbers,30/09/2011
 9018 00,Allocated,GCI Network Solutions Limited,10 digit numbers,02/01/2025
 9018 01,Allocated,Dynamic Mobile Billing Limited,10 digit numbers,20/07/2001
-9018 02,Allocated,Vodafone Ltd (Thus),10 digit numbers,28/02/2012
+9018 02,Quarantined,,10 digit numbers,
 9018 06,Allocated,Virgin Media Limited,10 digit numbers,08/04/2016
 9018 07,Allocated,PLATFORMX COMMUNICATIONS LIMITED,10 digit numbers,05/11/2026
 9018 08,Allocated,Atlas Interactive Group Limited,10 digit numbers,03/02/2000
